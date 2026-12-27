@@ -1,0 +1,2886 @@
+[
+ {
+  "macro_f1": 0.9964930290977602,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    49,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    33745,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    41589,
+    1,
+    185,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    3158,
+    3,
+    0,
+    4
+   ],
+   [
+    0,
+    0,
+    0,
+    350,
+    0,
+    40536,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    48189,
+    0
+   ],
+   [
+    0,
+    3,
+    0,
+    4,
+    6,
+    0,
+    0,
+    4122
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.98,
+   "HTTP_Flood": 0.9999703668582943,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.995523745691306,
+   "Port_Scanning": 0.9974731522425774,
+   "TCP_Flood": 0.9914396125813236,
+   "UDP_Flood": 1.0,
+   "benign": 0.9968561064087061
+  },
+  "benign_fpr": 0.003143893591293833,
+  "attack_detect": 0.9999642463426988,
+  "scheme": "random",
+  "fold": 0,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 127,
+   "learning_rate": 0.1,
+   "min_child_samples": 20,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.9976222174331781,
+  "secs": 392.9734060764313,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9970242838205421,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    50,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    33717,
+    0,
+    0,
+    29,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    41544,
+    0,
+    232,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    3156,
+    3,
+    0,
+    6
+   ],
+   [
+    0,
+    0,
+    0,
+    352,
+    0,
+    40534,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    48189,
+    0
+   ],
+   [
+    0,
+    3,
+    0,
+    4,
+    5,
+    0,
+    0,
+    4123
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9991406388905352,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9944465721945615,
+   "Port_Scanning": 0.9968414403032217,
+   "TCP_Flood": 0.9913906960817884,
+   "UDP_Flood": 1.0,
+   "benign": 0.9970979443772672
+  },
+  "benign_fpr": 0.002902055622732769,
+  "attack_detect": 0.9999642463426988,
+  "scheme": "random",
+  "fold": 0,
+  "model": "xgb",
+  "params": {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "min_child_weight": 10.0,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 1.0
+  },
+  "val_f1": 0.9969535447095033,
+  "secs": 779.0118420124054,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9559072259954671,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    50,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    33734,
+    0,
+    0,
+    12,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    41578,
+    0,
+    196,
+    0,
+    2
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    3157,
+    5,
+    0,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    219,
+    8,
+    40659,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    48189,
+    0
+   ],
+   [
+    0,
+    6,
+    2,
+    4,
+    8,
+    0,
+    0,
+    4115
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9996444022995318,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9952604366143241,
+   "Port_Scanning": 0.9971572962728995,
+   "TCP_Flood": 0.9944479773027443,
+   "UDP_Flood": 1.0,
+   "benign": 0.9951632406287787
+  },
+  "benign_fpr": 0.0048367593712212815,
+  "attack_detect": 0.9999702052855823,
+  "scheme": "random",
+  "fold": 0,
+  "model": "rf",
+  "params": {
+   "max_depth": 40,
+   "min_samples_leaf": 5,
+   "max_features": 0.2
+  },
+  "val_f1": 0.9975249930862023,
+  "secs": 1181.4950592517853,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9946968779828629,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    50,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    33735,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    40932,
+    0,
+    838,
+    0,
+    6
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    3159,
+    5,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    218,
+    56,
+    40612,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    48189,
+    0
+   ],
+   [
+    0,
+    8,
+    0,
+    4,
+    8,
+    0,
+    0,
+    4115
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9996740354412375,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9797970126388357,
+   "Port_Scanning": 0.9977890082122552,
+   "TCP_Flood": 0.9932984395636648,
+   "UDP_Flood": 1.0,
+   "benign": 0.9951632406287787
+  },
+  "benign_fpr": 0.0048367593712212815,
+  "attack_detect": 0.9998927390280964,
+  "scheme": "random",
+  "fold": 0,
+  "model": "mlp",
+  "params": {
+   "width": 256,
+   "depth": 2,
+   "dropout": 0.0,
+   "lr": 0.001,
+   "wd": 0.0
+  },
+  "val_f1": 0.9965669285679528,
+  "secs": 353.11703848838806,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.997793844503233,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    50,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    33743,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    41553,
+    0,
+    223,
+    0,
+    0
+   ],
+   [
+    0,
+    6,
+    0,
+    0,
+    3159,
+    1,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    365,
+    0,
+    40520,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    48189,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    1,
+    5,
+    0,
+    0,
+    4129
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9999407319602904,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9946620068939104,
+   "Port_Scanning": 0.9974739501105147,
+   "TCP_Flood": 0.9910725204842852,
+   "UDP_Flood": 1.0,
+   "benign": 0.9983075435203095
+  },
+  "benign_fpr": 0.0016924564796905223,
+  "attack_detect": 0.9999821229582928,
+  "scheme": "random",
+  "fold": 1,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 31,
+   "learning_rate": 0.05,
+   "min_child_samples": 20,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.998263827824758,
+  "secs": 537.7427270412445,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.996101225350812,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    50,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    33735,
+    0,
+    0,
+    9,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    41465,
+    0,
+    310,
+    0,
+    1
+   ],
+   [
+    0,
+    6,
+    0,
+    0,
+    3159,
+    1,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    377,
+    0,
+    40508,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    48189,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    2,
+    3,
+    0,
+    0,
+    4129
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.999703659801452,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9925555342780544,
+   "Port_Scanning": 0.9974739501105147,
+   "TCP_Flood": 0.9907790143084261,
+   "UDP_Flood": 1.0,
+   "benign": 0.9983075435203095
+  },
+  "benign_fpr": 0.0016924564796905223,
+  "attack_detect": 0.9999821229582928,
+  "scheme": "random",
+  "fold": 1,
+  "model": "xgb",
+  "params": {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "min_child_weight": 5.0,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 5.0
+  },
+  "val_f1": 0.9976787964634484,
+  "secs": 575.3688294887543,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.8720855561939396,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    50,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    33735,
+    0,
+    0,
+    7,
+    0,
+    0,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    41726,
+    0,
+    48,
+    0,
+    2
+   ],
+   [
+    0,
+    6,
+    0,
+    0,
+    3156,
+    2,
+    0,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    259,
+    0,
+    40626,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    48189,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    3,
+    4,
+    0,
+    0,
+    4127
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.999703659801452,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9988031405591727,
+   "Port_Scanning": 0.9965266814019577,
+   "TCP_Flood": 0.9936651583710407,
+   "UDP_Flood": 1.0,
+   "benign": 0.9978239845261122
+  },
+  "benign_fpr": 0.0021760154738878143,
+  "attack_detect": 0.9999463688748785,
+  "scheme": "random",
+  "fold": 1,
+  "model": "rf",
+  "params": {
+   "max_depth": 40,
+   "min_samples_leaf": 1,
+   "max_features": 0.7
+  },
+  "val_f1": 0.9986288330297446,
+  "secs": 781.699285030365,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9949378448512127,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    50,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    33739,
+    0,
+    0,
+    0,
+    1,
+    0,
+    5
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    40851,
+    0,
+    920,
+    0,
+    5
+   ],
+   [
+    0,
+    6,
+    0,
+    0,
+    3158,
+    1,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    96,
+    0,
+    40789,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    48189,
+    0
+   ],
+   [
+    1,
+    3,
+    0,
+    3,
+    7,
+    0,
+    0,
+    4122
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9998221958808713,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9778581003446956,
+   "Port_Scanning": 0.997158193874329,
+   "TCP_Flood": 0.9976519505931271,
+   "UDP_Flood": 1.0,
+   "benign": 0.996615087040619
+  },
+  "benign_fpr": 0.0033849129593810446,
+  "attack_detect": 0.9999284918331715,
+  "scheme": "random",
+  "fold": 1,
+  "model": "mlp",
+  "params": {
+   "width": 128,
+   "depth": 2,
+   "dropout": 0.1,
+   "lr": 0.001,
+   "wd": 0.0
+  },
+  "val_f1": 0.9907043378768796,
+  "secs": 437.0480806827545,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9967365493123255,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    49,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    33744,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    41597,
+    0,
+    179,
+    0,
+    0
+   ],
+   [
+    0,
+    3,
+    0,
+    0,
+    3163,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    357,
+    1,
+    40527,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    48190,
+    0
+   ],
+   [
+    1,
+    3,
+    0,
+    2,
+    4,
+    0,
+    1,
+    4124
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9999703659801452,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9957152432018384,
+   "Port_Scanning": 0.9987369750552574,
+   "TCP_Flood": 0.991243732420203,
+   "UDP_Flood": 1.0,
+   "benign": 0.9973397823458283
+  },
+  "benign_fpr": 0.002660217654171705,
+  "attack_detect": 0.9999940410216073,
+  "scheme": "random",
+  "fold": 2,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 15,
+   "learning_rate": 0.1,
+   "min_child_samples": 10,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.8728269500562063,
+  "secs": 833.4381139278412,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9976338056893057,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    49,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    33738,
+    0,
+    0,
+    6,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    41553,
+    0,
+    223,
+    0,
+    0
+   ],
+   [
+    0,
+    3,
+    0,
+    0,
+    3162,
+    1,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    395,
+    2,
+    40488,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    48190,
+    0
+   ],
+   [
+    0,
+    3,
+    0,
+    4,
+    2,
+    0,
+    0,
+    4126
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9997925618610164,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9946620068939104,
+   "Port_Scanning": 0.9984212188190716,
+   "TCP_Flood": 0.9902898373486608,
+   "UDP_Flood": 1.0,
+   "benign": 0.9978234582829504
+  },
+  "benign_fpr": 0.002176541717049577,
+  "attack_detect": 0.9999880820432145,
+  "scheme": "random",
+  "fold": 2,
+  "model": "xgb",
+  "params": {
+   "max_depth": 4,
+   "learning_rate": 0.1,
+   "min_child_weight": 1.0,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.997664754274094,
+  "secs": 520.189582824707,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.998450737862005,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    49,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    33739,
+    0,
+    0,
+    5,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    41702,
+    0,
+    73,
+    0,
+    1
+   ],
+   [
+    0,
+    3,
+    0,
+    0,
+    3160,
+    3,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    260,
+    0,
+    40625,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    48190,
+    0
+   ],
+   [
+    0,
+    3,
+    0,
+    7,
+    2,
+    0,
+    0,
+    4123
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9998221958808713,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9982286480275756,
+   "Port_Scanning": 0.9977897063467004,
+   "TCP_Flood": 0.9936406995230525,
+   "UDP_Flood": 1.0,
+   "benign": 0.9970979443772672
+  },
+  "benign_fpr": 0.002902055622732769,
+  "attack_detect": 0.9999821230648218,
+  "scheme": "random",
+  "fold": 2,
+  "model": "rf",
+  "params": {
+   "max_depth": 40,
+   "min_samples_leaf": 1,
+   "max_features": 0.2
+  },
+  "val_f1": 0.873594898405638,
+  "secs": 471.694926738739,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9518352720776501,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    49,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    33727,
+    0,
+    0,
+    1,
+    0,
+    0,
+    17
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    40908,
+    0,
+    867,
+    0,
+    1
+   ],
+   [
+    0,
+    3,
+    0,
+    0,
+    3162,
+    1,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    146,
+    3,
+    40736,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    48189,
+    0
+   ],
+   [
+    2,
+    4,
+    2,
+    6,
+    5,
+    0,
+    0,
+    4116
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9994665876426138,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9792225201072386,
+   "Port_Scanning": 0.9984212188190716,
+   "TCP_Flood": 0.9963556316497493,
+   "UDP_Flood": 0.9999792488068064,
+   "benign": 0.9954050785973397
+  },
+  "benign_fpr": 0.004594921402660218,
+  "attack_detect": 0.9998867794105378,
+  "scheme": "random",
+  "fold": 2,
+  "model": "mlp",
+  "params": {
+   "width": 512,
+   "depth": 2,
+   "dropout": 0.0,
+   "lr": 0.001,
+   "wd": 0.0001
+  },
+  "val_f1": 0.9963593993252499,
+  "secs": 334.05469846725464,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.8635787847790806,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    87,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    48556,
+    0,
+    1,
+    845,
+    0,
+    0,
+    22
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    50323,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    5,
+    0,
+    6738,
+    415,
+    1684,
+    0,
+    208
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    79384,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    29892,
+    0
+   ],
+   [
+    4,
+    0,
+    0,
+    16,
+    1,
+    0,
+    0,
+    1745
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9824376820977663,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.04585635359116022,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0,
+   "benign": 0.9881087202718006
+  },
+  "benign_fpr": 0.01189127972819932,
+  "attack_detect": 0.9989457375711627,
+  "scheme": "group",
+  "fold": 0,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 31,
+   "learning_rate": 0.1,
+   "min_child_samples": 50,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 1.0
+  },
+  "val_f1": 0.8766540709366162,
+  "secs": 178.8978259563446,
+  "test_devices": [
+   "2022-10"
+  ]
+ },
+ {
+  "macro_f1": 0.6488650236548834,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    87,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    48560,
+    0,
+    0,
+    845,
+    0,
+    0,
+    19
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    50323,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    409,
+    1722,
+    0,
+    6919
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    79384,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    25891,
+    4001
+   ],
+   [
+    7,
+    0,
+    0,
+    10,
+    2,
+    0,
+    1,
+    1746
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9825186144383296,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.04519337016574586,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 0.8661514786564968,
+   "benign": 0.9886749716874292
+  },
+  "benign_fpr": 0.011325028312570781,
+  "attack_detect": 0.9498491946351794,
+  "scheme": "group",
+  "fold": 0,
+  "model": "xgb",
+  "params": {
+   "max_depth": 10,
+   "learning_rate": 0.05,
+   "min_child_weight": 1.0,
+   "colsample_bytree": 1.0,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.8080337661545455,
+  "secs": 68.7776563167572,
+  "test_devices": [
+   "2022-10"
+  ]
+ },
+ {
+  "macro_f1": 0.7993915892444564,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    87,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    48576,
+    0,
+    0,
+    845,
+    0,
+    0,
+    3
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    50323,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    405,
+    1722,
+    0,
+    6923
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    79384,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    29892,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    10,
+    1,
+    0,
+    0,
+    1755
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9828423438005827,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.044751381215469614,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0,
+   "benign": 0.9937712344280861
+  },
+  "benign_fpr": 0.00622876557191393,
+  "attack_detect": 0.9682529496429259,
+  "scheme": "group",
+  "fold": 0,
+  "model": "rf",
+  "params": {
+   "max_depth": 40,
+   "min_samples_leaf": 2,
+   "max_features": 0.7
+  },
+  "val_f1": 0.8433115778505451,
+  "secs": 415.00808095932007,
+  "test_devices": [
+   "2022-10"
+  ]
+ },
+ {
+  "macro_f1": 0.7694856718182799,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    87,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    48551,
+    0,
+    0,
+    846,
+    0,
+    0,
+    27
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    50323,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    22,
+    0,
+    16,
+    414,
+    1607,
+    87,
+    6904
+   ],
+   [
+    0,
+    0,
+    0,
+    1349,
+    0,
+    78035,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    29892,
+    0
+   ],
+   [
+    3,
+    0,
+    1,
+    10,
+    1,
+    0,
+    0,
+    1751
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.9823365166720621,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.04574585635359116,
+   "TCP_Flood": 0.9830066512143505,
+   "UDP_Flood": 1.0,
+   "benign": 0.9915062287655719
+  },
+  "benign_fpr": 0.008493771234428085,
+  "attack_detect": 0.9682300308944729,
+  "scheme": "group",
+  "fold": 0,
+  "model": "mlp",
+  "params": {
+   "width": 512,
+   "depth": 2,
+   "dropout": 0.0,
+   "lr": 0.003,
+   "wd": 0.0
+  },
+  "val_f1": 0.7984942001089236,
+  "secs": 441.8692467212677,
+  "test_devices": [
+   "2022-10"
+  ]
+ },
+ {
+  "macro_f1": 0.714595650536183,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    43,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    82,
+    0,
+    0,
+    0,
+    0,
+    0,
+    984
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    11660,
+    0,
+    3548,
+    0,
+    25
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    341,
+    25,
+    0,
+    67
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    29444,
+    0
+   ],
+   [
+    2,
+    60,
+    7,
+    6,
+    22,
+    0,
+    0,
+    9736
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.07692307692307693,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.7654434451519727,
+   "Port_Scanning": 0.7875288683602771,
+   "UDP_Flood": 1.0,
+   "benign": 0.990135258822333
+  },
+  "benign_fpr": 0.009864741177667039,
+  "attack_detect": 0.9767200346170489,
+  "scheme": "group",
+  "fold": 1,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 15,
+   "learning_rate": 0.1,
+   "min_child_samples": 50,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 5.0
+  },
+  "val_f1": 0.8623908231990776,
+  "secs": 165.4541473388672,
+  "test_devices": [
+   "2022-09"
+  ]
+ },
+ {
+  "macro_f1": 0.8042903345442831,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    43,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1066
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    11684,
+    0,
+    3548,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    340,
+    7,
+    0,
+    85
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    29444,
+    0
+   ],
+   [
+    4,
+    87,
+    0,
+    4,
+    11,
+    3,
+    0,
+    9724
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.767018971968752,
+   "Port_Scanning": 0.7852193995381063,
+   "UDP_Flood": 1.0,
+   "benign": 0.9889148784704567
+  },
+  "benign_fpr": 0.011085121529543374,
+  "attack_detect": 0.9750757247944613,
+  "scheme": "group",
+  "fold": 1,
+  "model": "xgb",
+  "params": {
+   "max_depth": 10,
+   "learning_rate": 0.1,
+   "min_child_weight": 10.0,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 5.0
+  },
+  "val_f1": 0.864543066028128,
+  "secs": 49.89340090751648,
+  "test_devices": [
+   "2022-09"
+  ]
+ },
+ {
+  "macro_f1": 0.8436279021425338,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    43,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1066,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    11685,
+    0,
+    3548,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    339,
+    34,
+    0,
+    60
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    29444,
+    0
+   ],
+   [
+    0,
+    47,
+    8,
+    8,
+    11,
+    1,
+    0,
+    9758
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.7670846189194512,
+   "Port_Scanning": 0.7829099307159353,
+   "UDP_Flood": 1.0,
+   "benign": 0.9923726228007729
+  },
+  "benign_fpr": 0.007627377199227093,
+  "attack_detect": 0.9987018606663782,
+  "scheme": "group",
+  "fold": 1,
+  "model": "rf",
+  "params": {
+   "max_depth": null,
+   "min_samples_leaf": 1,
+   "max_features": 0.4
+  },
+  "val_f1": 0.7993968962364494,
+  "secs": 383.4283139705658,
+  "test_devices": [
+   "2022-09"
+  ]
+ },
+ {
+  "macro_f1": 0.7636224516219405,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    43,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1066
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    11653,
+    0,
+    3548,
+    0,
+    32
+   ],
+   [
+    0,
+    11,
+    0,
+    2,
+    342,
+    0,
+    26,
+    52
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    29444,
+    0
+   ],
+   [
+    0,
+    56,
+    1,
+    4,
+    10,
+    0,
+    0,
+    9762
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.7649839164970788,
+   "Port_Scanning": 0.789838337182448,
+   "UDP_Flood": 1.0,
+   "benign": 0.9927794162513983
+  },
+  "benign_fpr": 0.007220583748601648,
+  "attack_detect": 0.975118996105582,
+  "scheme": "group",
+  "fold": 1,
+  "model": "mlp",
+  "params": {
+   "width": 128,
+   "depth": 2,
+   "dropout": 0.1,
+   "lr": 0.001,
+   "wd": 0.0
+  },
+  "val_f1": 0.8987524737084459,
+  "secs": 415.2275335788727,
+  "test_devices": [
+   "2022-09"
+  ]
+ },
+ {
+  "macro_f1": 0.46477210713542755,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    19,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    712,
+    0,
+    5013,
+    500,
+    0,
+    0,
+    44521
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    59374,
+    8,
+    0,
+    0,
+    390
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    17,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    37850,
+    0,
+    0,
+    0,
+    5422
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    74799,
+    10428
+   ],
+   [
+    2,
+    395,
+    0,
+    20,
+    12,
+    0,
+    0,
+    378
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.01403066251527214,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.993341363849294,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 0.0,
+   "UDP_Flood": 0.8775929228458795,
+   "benign": 0.4684014869888476
+  },
+  "benign_fpr": 0.5315985130111525,
+  "attack_detect": 0.7458336819208566,
+  "scheme": "group",
+  "fold": 2,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 15,
+   "learning_rate": 0.05,
+   "min_child_samples": 50,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 1.0
+  },
+  "val_f1": 0.5370761434572923,
+  "secs": 22.61476969718933,
+  "test_devices": [
+   "2022-08"
+  ]
+ },
+ {
+  "macro_f1": 0.4458441074982253,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10
+   ],
+   [
+    0,
+    680,
+    0,
+    5129,
+    81,
+    0,
+    0,
+    44856
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    59494,
+    3,
+    0,
+    0,
+    275
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    17,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    40519,
+    0,
+    0,
+    0,
+    2753
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    75375,
+    9855
+   ],
+   [
+    2,
+    397,
+    0,
+    25,
+    7,
+    0,
+    0,
+    376
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.013400070941552043,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9953489928394565,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 0.0,
+   "UDP_Flood": 0.8843509480007509,
+   "benign": 0.46592317224287483
+  },
+  "benign_fpr": 0.5340768277571252,
+  "attack_detect": 0.758433029365013,
+  "scheme": "group",
+  "fold": 2,
+  "model": "xgb",
+  "params": {
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "min_child_weight": 1.0,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 5.0
+  },
+  "val_f1": 0.4696005768959306,
+  "secs": 27.51625370979309,
+  "test_devices": [
+   "2022-08"
+  ]
+ },
+ {
+  "macro_f1": 0.46468623574620604,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    19,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    460,
+    0,
+    4311,
+    877,
+    0,
+    0,
+    45098
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    59218,
+    554,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    17,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    39832,
+    3440,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    85232,
+    0
+   ],
+   [
+    2,
+    394,
+    0,
+    18,
+    4,
+    0,
+    0,
+    389
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 0.009064753872226383,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9907314461620825,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 0.0,
+   "UDP_Flood": 1.0,
+   "benign": 0.48203221809169766
+  },
+  "benign_fpr": 0.5179677819083024,
+  "attack_detect": 0.8113527984606375,
+  "scheme": "group",
+  "fold": 2,
+  "model": "rf",
+  "params": {
+   "max_depth": 20,
+   "min_samples_leaf": 5,
+   "max_features": 0.7
+  },
+  "val_f1": 0.5143511226750266,
+  "secs": 97.06181502342224,
+  "test_devices": [
+   "2022-08"
+  ]
+ },
+ {
+  "macro_f1": 0.49479393924201576,
+  "classes_evaluated": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "confusion": [
+   [
+    18,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    4747,
+    0,
+    97,
+    124,
+    0,
+    0,
+    45778
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    56150,
+    2,
+    0,
+    0,
+    3620
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    17,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    40769,
+    0,
+    0,
+    0,
+    2503
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    74699,
+    10531
+   ],
+   [
+    2,
+    395,
+    0,
+    2,
+    6,
+    0,
+    0,
+    402
+   ]
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.9473684210526315,
+   "HTTP_Flood": 0.09354431876404051,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9394030649802583,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 0.0,
+   "UDP_Flood": 0.8764196545898254,
+   "benign": 0.49814126394052044
+  },
+  "benign_fpr": 0.5018587360594795,
+  "attack_detect": 0.7388396218522547,
+  "scheme": "group",
+  "fold": 2,
+  "model": "mlp",
+  "params": {
+   "width": 128,
+   "depth": 2,
+   "dropout": 0.0,
+   "lr": 0.003,
+   "wd": 0.0001
+  },
+  "val_f1": 0.5355227972068448,
+  "secs": 108.24421215057373,
+  "test_devices": [
+   "2022-08"
+  ]
+ }
+]

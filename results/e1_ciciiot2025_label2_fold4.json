@@ -1,0 +1,136 @@
+[
+ {
+  "macro_f1": 0.8684451534155339,
+  "recall": {
+   "benign": 0.9605763281180942,
+   "ddos": 0.902218879277924,
+   "dos": 0.9044117647058824,
+   "malware": 0.48428835489833644,
+   "mitm": 0.8910891089108911,
+   "recon": 0.9004854368932039
+  },
+  "benign_fpr": 0.03942367188190577,
+  "attack_detect": 0.9311277382132876,
+  "scheme": "group",
+  "fold": 4,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 63,
+   "learning_rate": 0.05,
+   "min_child_samples": 10,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.7637768120134041,
+  "secs": 144.11541533470154,
+  "test_devices": [
+   "accelerometer-sensor",
+   "dekco-camera",
+   "motion-sensor",
+   "plug-edge1",
+   "plug-flame",
+   "plug-mqtt",
+   "wisenet-camera"
+  ]
+ },
+ {
+  "macro_f1": 0.8679988439360722,
+  "recall": {
+   "benign": 0.9621674180146734,
+   "ddos": 0.9067318540804814,
+   "dos": 0.9044117647058824,
+   "malware": 0.4879852125693161,
+   "mitm": 0.8910891089108911,
+   "recon": 0.8956310679611651
+  },
+  "benign_fpr": 0.037832581985326616,
+  "attack_detect": 0.9300459749391509,
+  "scheme": "group",
+  "fold": 4,
+  "model": "xgb",
+  "params": {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "min_child_weight": 10.0,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.7687375574192106,
+  "secs": 93.93357491493225,
+  "test_devices": [
+   "accelerometer-sensor",
+   "dekco-camera",
+   "motion-sensor",
+   "plug-edge1",
+   "plug-flame",
+   "plug-mqtt",
+   "wisenet-camera"
+  ]
+ },
+ {
+  "macro_f1": 0.8681844629158384,
+  "recall": {
+   "benign": 0.9617254485989569,
+   "ddos": 0.9089883414817601,
+   "dos": 0.9044117647058824,
+   "malware": 0.5268022181146026,
+   "mitm": 0.8851485148514852,
+   "recon": 0.883495145631068
+  },
+  "benign_fpr": 0.03827455140104305,
+  "attack_detect": 0.9262598034796719,
+  "scheme": "group",
+  "fold": 4,
+  "model": "rf",
+  "params": {
+   "max_depth": 40,
+   "min_samples_leaf": 2,
+   "max_features": 0.2
+  },
+  "val_f1": 0.7240314446521093,
+  "secs": 211.65801978111267,
+  "test_devices": [
+   "accelerometer-sensor",
+   "dekco-camera",
+   "motion-sensor",
+   "plug-edge1",
+   "plug-flame",
+   "plug-mqtt",
+   "wisenet-camera"
+  ]
+ },
+ {
+  "macro_f1": 0.6825152144762162,
+  "recall": {
+   "benign": 0.6826659595156015,
+   "ddos": 0.871004136893569,
+   "dos": 0.8287815126050421,
+   "malware": 0.3955637707948244,
+   "mitm": 0.7643564356435644,
+   "recon": 0.7786849073256841
+  },
+  "benign_fpr": 0.3173340404843985,
+  "attack_detect": 0.915352023798792,
+  "scheme": "group",
+  "fold": 4,
+  "model": "mlp",
+  "params": {
+   "width": 512,
+   "depth": 2,
+   "dropout": 0.0,
+   "lr": 0.001,
+   "wd": 0.0
+  },
+  "val_f1": 0.6994128811442701,
+  "secs": 82.70328879356384,
+  "test_devices": [
+   "accelerometer-sensor",
+   "dekco-camera",
+   "motion-sensor",
+   "plug-edge1",
+   "plug-flame",
+   "plug-mqtt",
+   "wisenet-camera"
+  ]
+ }
+]

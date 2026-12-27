@@ -1,0 +1,130 @@
+[
+ {
+  "kind": "null",
+  "stream": "real",
+  "detector": "martingale_auto",
+  "entities": 32,
+  "median_horizon": 83.0,
+  "p_false_trigger": 0.03125
+ },
+ {
+  "kind": "change",
+  "stream": "real benign->attack",
+  "detector": "martingale_auto",
+  "streams": 1,
+  "detected": 1.0,
+  "median_delay": 10.0
+ },
+ {
+  "kind": "null",
+  "stream": "real",
+  "detector": "martingale_thin5",
+  "entities": 32,
+  "median_horizon": 83.0,
+  "p_false_trigger": 0.03125
+ },
+ {
+  "kind": "change",
+  "stream": "real benign->attack",
+  "detector": "martingale_thin5",
+  "streams": 1,
+  "detected": 1.0,
+  "median_delay": 144.0
+ },
+ {
+  "kind": "null",
+  "stream": "real",
+  "detector": "martingale_thin20",
+  "entities": 32,
+  "median_horizon": 83.0,
+  "p_false_trigger": 0.0
+ },
+ {
+  "kind": "change",
+  "stream": "real benign->attack",
+  "detector": "martingale_thin20",
+  "streams": 1,
+  "detected": 0.0,
+  "median_delay": null
+ },
+ {
+  "kind": "null",
+  "stream": "real",
+  "detector": "martingale",
+  "entities": 32,
+  "median_horizon": 83.0,
+  "p_false_trigger": 0.09375
+ },
+ {
+  "kind": "change",
+  "stream": "real benign->attack",
+  "detector": "martingale",
+  "streams": 1,
+  "detected": 1.0,
+  "median_delay": 48.0
+ },
+ {
+  "kind": "null",
+  "stream": "real",
+  "detector": "martingale_power",
+  "entities": 32,
+  "median_horizon": 83.0,
+  "p_false_trigger": 0.0
+ },
+ {
+  "kind": "change",
+  "stream": "real benign->attack",
+  "detector": "martingale_power",
+  "streams": 1,
+  "detected": 0.0,
+  "median_delay": null
+ },
+ {
+  "kind": "null",
+  "stream": "real",
+  "detector": "ks_all",
+  "entities": 32,
+  "median_horizon": 83.0,
+  "p_false_trigger": 0.09375
+ },
+ {
+  "kind": "change",
+  "stream": "real benign->attack",
+  "detector": "ks_all",
+  "streams": 1,
+  "detected": 1.0,
+  "median_delay": 43.0
+ },
+ {
+  "kind": "null",
+  "stream": "real",
+  "detector": "ks_below",
+  "entities": 32,
+  "median_horizon": 83.0,
+  "p_false_trigger": 0.09375
+ },
+ {
+  "kind": "change",
+  "stream": "real benign->attack",
+  "detector": "ks_below",
+  "streams": 1,
+  "detected": 1.0,
+  "median_delay": 43.0
+ },
+ {
+  "kind": "null",
+  "stream": "real",
+  "detector": "cusum",
+  "entities": 32,
+  "median_horizon": 83.0,
+  "p_false_trigger": 0.5625
+ },
+ {
+  "kind": "change",
+  "stream": "real benign->attack",
+  "detector": "cusum",
+  "streams": 1,
+  "detected": 1.0,
+  "median_delay": 34.0
+ }
+]

@@ -1,0 +1,1246 @@
+[
+ {
+  "macro_f1": 0.9262512922625641,
+  "recall": {
+   "benign": 0.9853713428357089,
+   "bruteforce": 0.7945205479452054,
+   "ddos": 0.9438914027149321,
+   "dos": 0.9615058024341919,
+   "malware": 0.9185236768802229,
+   "mitm": 0.9302168021680217,
+   "recon": 0.9292019455953883,
+   "web": 0.975
+  },
+  "benign_fpr": 0.014628657164291074,
+  "attack_detect": 0.9725797425853385,
+  "scheme": "random",
+  "fold": 0,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 63,
+   "learning_rate": 0.1,
+   "min_child_samples": 20,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 1.0
+  },
+  "val_f1": 0.9199974186071567,
+  "secs": 243.32310390472412,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.923314580803992,
+  "recall": {
+   "benign": 0.9832708177044261,
+   "bruteforce": 0.7842465753424658,
+   "ddos": 0.9423831070889894,
+   "dos": 0.9623549391452024,
+   "malware": 0.9233983286908078,
+   "mitm": 0.9302168021680217,
+   "recon": 0.9301026842010448,
+   "web": 0.9770833333333333
+  },
+  "benign_fpr": 0.016729182295573894,
+  "attack_detect": 0.9738232916744388,
+  "scheme": "random",
+  "fold": 0,
+  "model": "xgb",
+  "params": {
+   "max_depth": 10,
+   "learning_rate": 0.1,
+   "min_child_weight": 5.0,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.9167342657680009,
+  "secs": 283.4665141105652,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9123426948069988,
+  "recall": {
+   "benign": 0.959264816204051,
+   "bruteforce": 0.708904109589041,
+   "ddos": 0.9417797888386124,
+   "dos": 0.9637701669968864,
+   "malware": 0.91991643454039,
+   "mitm": 0.9369918699186992,
+   "recon": 0.9176724914429832,
+   "web": 0.98125
+  },
+  "benign_fpr": 0.04073518379594899,
+  "attack_detect": 0.9681651433190325,
+  "scheme": "random",
+  "fold": 0,
+  "model": "rf",
+  "params": {
+   "max_depth": null,
+   "min_samples_leaf": 1,
+   "max_features": 0.2
+  },
+  "val_f1": 0.9094017640908891,
+  "secs": 285.63310408592224,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.8678511077890639,
+  "recall": {
+   "benign": 0.9582145536384096,
+   "bruteforce": 0.8253424657534246,
+   "ddos": 0.8944193061840121,
+   "dos": 0.9303707896971413,
+   "malware": 0.899025069637883,
+   "mitm": 0.8882113821138211,
+   "recon": 0.8911907764366781,
+   "web": 0.9729166666666667
+  },
+  "benign_fpr": 0.0417854463615904,
+  "attack_detect": 0.9627557047814462,
+  "scheme": "random",
+  "fold": 0,
+  "model": "mlp",
+  "params": {
+   "width": 512,
+   "depth": 3,
+   "dropout": 0.1,
+   "lr": 0.001,
+   "wd": 0.0001
+  },
+  "val_f1": 0.8743010078499799,
+  "secs": 162.1748607158661,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9243533080885105,
+  "recall": {
+   "benign": 0.9847700502663366,
+   "bruteforce": 0.7431506849315068,
+   "ddos": 0.9538600723763571,
+   "dos": 0.960079275198188,
+   "malware": 0.9261838440111421,
+   "mitm": 0.9444820582261341,
+   "recon": 0.926860025220681,
+   "web": 0.9770833333333333
+  },
+  "benign_fpr": 0.01522994973366344,
+  "attack_detect": 0.9742601342949515,
+  "scheme": "random",
+  "fold": 1,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 31,
+   "learning_rate": 0.05,
+   "min_child_samples": 20,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.9197978551499316,
+  "secs": 253.7032811641693,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9193138862428839,
+  "recall": {
+   "benign": 0.9851451721809588,
+   "bruteforce": 0.7123287671232876,
+   "ddos": 0.9514475271411339,
+   "dos": 0.9589467723669309,
+   "malware": 0.9171309192200557,
+   "mitm": 0.939742721733243,
+   "recon": 0.927400468384075,
+   "web": 0.9791666666666666
+  },
+  "benign_fpr": 0.014854827819041188,
+  "attack_detect": 0.9738249191743348,
+  "scheme": "random",
+  "fold": 1,
+  "model": "xgb",
+  "params": {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "min_child_weight": 1.0,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 1.0
+  },
+  "val_f1": 0.9216959028264106,
+  "secs": 472.0996747016907,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9071709142551467,
+  "recall": {
+   "benign": 0.9624127841548503,
+   "bruteforce": 0.6575342465753424,
+   "ddos": 0.9532569360675512,
+   "dos": 0.9592298980747452,
+   "malware": 0.9178272980501393,
+   "mitm": 0.9356804333107651,
+   "recon": 0.9171320482795893,
+   "web": 0.98125
+  },
+  "benign_fpr": 0.03758721584514967,
+  "attack_detect": 0.9708405869186769,
+  "scheme": "random",
+  "fold": 1,
+  "model": "rf",
+  "params": {
+   "max_depth": null,
+   "min_samples_leaf": 1,
+   "max_features": 0.4
+  },
+  "val_f1": 0.9078663159239333,
+  "secs": 466.61468386650085,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.8769632071077351,
+  "recall": {
+   "benign": 0.9749418561032336,
+   "bruteforce": 0.8013698630136986,
+   "ddos": 0.9176718938480096,
+   "dos": 0.9020385050962627,
+   "malware": 0.8871866295264624,
+   "mitm": 0.8754231550440081,
+   "recon": 0.894433435417042,
+   "web": 0.9770833333333333
+  },
+  "benign_fpr": 0.02505814389676645,
+  "attack_detect": 0.9618875901517036,
+  "scheme": "random",
+  "fold": 1,
+  "model": "mlp",
+  "params": {
+   "width": 512,
+   "depth": 2,
+   "dropout": 0.1,
+   "lr": 0.001,
+   "wd": 0.0001
+  },
+  "val_f1": 0.8777914727665723,
+  "secs": 150.32463192939758,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9219968367717306,
+  "recall": {
+   "benign": 0.9834946357566209,
+   "bruteforce": 0.7397260273972602,
+   "ddos": 0.9475271411338962,
+   "dos": 0.9663080407701019,
+   "malware": 0.9192200557103064,
+   "mitm": 0.9390656736628301,
+   "recon": 0.9302828319221762,
+   "web": 0.9895833333333334
+  },
+  "benign_fpr": 0.0165053642433791,
+  "attack_detect": 0.9748196965928874,
+  "scheme": "random",
+  "fold": 2,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 127,
+   "learning_rate": 0.05,
+   "min_child_samples": 10,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 5.0
+  },
+  "val_f1": 0.9169427803535459,
+  "secs": 312.9525878429413,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9245919537348865,
+  "recall": {
+   "benign": 0.984845074649261,
+   "bruteforce": 0.7465753424657534,
+   "ddos": 0.9487334137515079,
+   "dos": 0.9657417893544734,
+   "malware": 0.9192200557103064,
+   "mitm": 0.9417738659444821,
+   "recon": 0.9328049000180147,
+   "web": 0.9895833333333334
+  },
+  "benign_fpr": 0.01515492535073899,
+  "attack_detect": 0.9748196965928874,
+  "scheme": "random",
+  "fold": 2,
+  "model": "xgb",
+  "params": {
+   "max_depth": 10,
+   "learning_rate": 0.05,
+   "min_child_weight": 1.0,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 5.0
+  },
+  "val_f1": 0.9198152195476568,
+  "secs": 351.8493273258209,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9102057765136851,
+  "recall": {
+   "benign": 0.9588866381574012,
+   "bruteforce": 0.660958904109589,
+   "ddos": 0.9484318455971049,
+   "dos": 0.9680067950169875,
+   "malware": 0.915041782729805,
+   "mitm": 0.930264048747461,
+   "recon": 0.9243379571248423,
+   "web": 0.9895833333333334
+  },
+  "benign_fpr": 0.041113361842598846,
+  "attack_detect": 0.9714623228052723,
+  "scheme": "random",
+  "fold": 2,
+  "model": "rf",
+  "params": {
+   "max_depth": 40,
+   "min_samples_leaf": 1,
+   "max_features": 0.2
+  },
+  "val_f1": 0.909757804976141,
+  "secs": 274.67463779449463,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.8775049712426757,
+  "recall": {
+   "benign": 0.9714157101057844,
+   "bruteforce": 0.7397260273972602,
+   "ddos": 0.9068154402895054,
+   "dos": 0.9365798414496036,
+   "malware": 0.9004178272980501,
+   "mitm": 0.9160460392687881,
+   "recon": 0.8915510718789408,
+   "web": 0.9833333333333333
+  },
+  "benign_fpr": 0.02858428989421562,
+  "attack_detect": 0.9644988808754041,
+  "scheme": "random",
+  "fold": 2,
+  "model": "mlp",
+  "params": {
+   "width": 512,
+   "depth": 2,
+   "dropout": 0.0,
+   "lr": 0.001,
+   "wd": 0.0001
+  },
+  "val_f1": 0.871742659030253,
+  "secs": 138.7344527244568,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9193732170968043,
+  "recall": {
+   "benign": 0.9869457573711456,
+   "bruteforce": 0.7010309278350515,
+   "ddos": 0.9505428226779252,
+   "dos": 0.9657417893544734,
+   "malware": 0.9116214335421016,
+   "mitm": 0.939742721733243,
+   "recon": 0.9207350027022159,
+   "web": 0.9853862212943633
+  },
+  "benign_fpr": 0.013054242628854377,
+  "attack_detect": 0.9710253062239632,
+  "scheme": "random",
+  "fold": 3,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 127,
+   "learning_rate": 0.05,
+   "min_child_samples": 10,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.9215929406517378,
+  "secs": 191.18578267097473,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9173650176752551,
+  "recall": {
+   "benign": 0.9870958061369945,
+   "bruteforce": 0.6838487972508591,
+   "ddos": 0.9508443908323281,
+   "dos": 0.9680067950169875,
+   "malware": 0.9157967988865693,
+   "mitm": 0.942450914014895,
+   "recon": 0.9196541163754278,
+   "web": 0.9874739039665971
+  },
+  "benign_fpr": 0.012904193863005477,
+  "attack_detect": 0.9707144189516881,
+  "scheme": "random",
+  "fold": 3,
+  "model": "xgb",
+  "params": {
+   "max_depth": 10,
+   "learning_rate": 0.05,
+   "min_child_weight": 1.0,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.9212889387927863,
+  "secs": 386.4300858974457,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9072677747119539,
+  "recall": {
+   "benign": 0.9647385400255083,
+   "bruteforce": 0.6701030927835051,
+   "ddos": 0.9502412545235223,
+   "dos": 0.9691392978482446,
+   "malware": 0.9109255393180237,
+   "mitm": 0.9289099526066351,
+   "recon": 0.9122680598090435,
+   "web": 0.9853862212943633
+  },
+  "benign_fpr": 0.03526145997449171,
+  "attack_detect": 0.9687247404091277,
+  "scheme": "random",
+  "fold": 3,
+  "model": "rf",
+  "params": {
+   "max_depth": null,
+   "min_samples_leaf": 1,
+   "max_features": 0.2
+  },
+  "val_f1": 0.9106170783047798,
+  "secs": 549.3703579902649,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.8729885629493452,
+  "recall": {
+   "benign": 0.9655638082376773,
+   "bruteforce": 0.7319587628865979,
+   "ddos": 0.9276236429433052,
+   "dos": 0.9034541336353341,
+   "malware": 0.9039665970772442,
+   "mitm": 0.8801624915368991,
+   "recon": 0.8859664925238696,
+   "web": 0.9832985386221295
+  },
+  "benign_fpr": 0.03443619176232275,
+  "attack_detect": 0.9639992538705465,
+  "scheme": "random",
+  "fold": 3,
+  "model": "mlp",
+  "params": {
+   "width": 128,
+   "depth": 2,
+   "dropout": 0.0,
+   "lr": 0.003,
+   "wd": 0.0
+  },
+  "val_f1": 0.8778315394328255,
+  "secs": 333.1219000816345,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9277339624595456,
+  "recall": {
+   "benign": 0.9854452697126567,
+   "bruteforce": 0.7773972602739726,
+   "ddos": 0.9556561085972851,
+   "dos": 0.9632040758562128,
+   "malware": 0.9136490250696379,
+   "mitm": 0.9308943089430894,
+   "recon": 0.9302828319221762,
+   "web": 0.9729166666666667
+  },
+  "benign_fpr": 0.014554730287343387,
+  "attack_detect": 0.9732015171298887,
+  "scheme": "random",
+  "fold": 4,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 127,
+   "learning_rate": 0.05,
+   "min_child_samples": 20,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 1.0
+  },
+  "val_f1": 0.9202238008966456,
+  "secs": 269.0332844257355,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9239740216807674,
+  "recall": {
+   "benign": 0.9868707329882211,
+   "bruteforce": 0.7705479452054794,
+   "ddos": 0.9541478129713424,
+   "dos": 0.9632040758562128,
+   "malware": 0.9136490250696379,
+   "mitm": 0.9254742547425474,
+   "recon": 0.9286615024319942,
+   "web": 0.9729166666666667
+  },
+  "benign_fpr": 0.013129267011778828,
+  "attack_detect": 0.9726419200397936,
+  "scheme": "random",
+  "fold": 4,
+  "model": "xgb",
+  "params": {
+   "max_depth": 8,
+   "learning_rate": 0.05,
+   "min_child_weight": 1.0,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.9200233246719182,
+  "secs": 388.01828837394714,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.9125419729072712,
+  "recall": {
+   "benign": 0.9742666366569135,
+   "bruteforce": 0.7705479452054794,
+   "ddos": 0.9481146304675716,
+   "dos": 0.961222756863855,
+   "malware": 0.9136490250696379,
+   "mitm": 0.9397018970189702,
+   "recon": 0.9122680598090435,
+   "web": 0.98125
+  },
+  "benign_fpr": 0.025733363343086502,
+  "attack_detect": 0.9678542560467575,
+  "scheme": "random",
+  "fold": 4,
+  "model": "rf",
+  "params": {
+   "max_depth": 40,
+   "min_samples_leaf": 2,
+   "max_features": 0.2
+  },
+  "val_f1": 0.906246204790019,
+  "secs": 431.613742351532,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.8746585662371742,
+  "recall": {
+   "benign": 0.9760672218471003,
+   "bruteforce": 0.8561643835616438,
+   "ddos": 0.9085972850678733,
+   "dos": 0.9334842909708463,
+   "malware": 0.8857938718662952,
+   "mitm": 0.8319783197831978,
+   "recon": 0.8926319582057287,
+   "web": 0.9666666666666667
+  },
+  "benign_fpr": 0.02393277815289969,
+  "attack_detect": 0.9585276378785053,
+  "scheme": "random",
+  "fold": 4,
+  "model": "mlp",
+  "params": {
+   "width": 128,
+   "depth": 3,
+   "dropout": 0.0,
+   "lr": 0.001,
+   "wd": 0.0
+  },
+  "val_f1": 0.8763869951395074,
+  "secs": 253.41883158683777,
+  "test_devices": null
+ },
+ {
+  "macro_f1": 0.6731924554310592,
+  "recall": {
+   "benign": 0.9777760629678216,
+   "bruteforce": 0.0,
+   "ddos": 0.8804385063377869,
+   "dos": 0.8638511518015357,
+   "malware": 0.80105302745393,
+   "mitm": 0.2879414572064906,
+   "recon": 0.917891436409955
+  },
+  "benign_fpr": 0.02222393703217841,
+  "attack_detect": 0.9772063777228834,
+  "scheme": "group",
+  "fold": 0,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 127,
+   "learning_rate": 0.1,
+   "min_child_samples": 10,
+   "colsample_bytree": 1.0,
+   "reg_lambda": 5.0
+  },
+  "val_f1": 0.8756233624665218,
+  "secs": 153.98538041114807,
+  "test_devices": [
+   "mqtt-broker",
+   "myq-camera",
+   "plug-cameras-dekco-blurams",
+   "plug-cameras-geeni",
+   "plug-motion",
+   "plug-proximity",
+   "rfid-sensor",
+   "sound-sensor"
+  ]
+ },
+ {
+  "macro_f1": 0.6862260662149513,
+  "recall": {
+   "benign": 0.9751524037348561,
+   "bruteforce": 0.0,
+   "ddos": 0.8879753340184995,
+   "dos": 0.8428824571766096,
+   "malware": 0.8145919518616022,
+   "mitm": 0.37193763919821826,
+   "recon": 0.914756025867137
+  },
+  "benign_fpr": 0.024847596265143917,
+  "attack_detect": 0.9777677969907927,
+  "scheme": "group",
+  "fold": 0,
+  "model": "xgb",
+  "params": {
+   "max_depth": 10,
+   "learning_rate": 0.1,
+   "min_child_weight": 5.0,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.8728241041524951,
+  "secs": 117.65818071365356,
+  "test_devices": [
+   "mqtt-broker",
+   "myq-camera",
+   "plug-cameras-dekco-blurams",
+   "plug-cameras-geeni",
+   "plug-motion",
+   "plug-proximity",
+   "rfid-sensor",
+   "sound-sensor"
+  ]
+ },
+ {
+  "macro_f1": 0.6566914343761329,
+  "recall": {
+   "benign": 0.9633459371865113,
+   "bruteforce": 0.0,
+   "ddos": 0.8862624186365193,
+   "dos": 0.8331364441819256,
+   "malware": 0.7762316660398646,
+   "mitm": 0.26057906458797325,
+   "recon": 0.9127963942778757
+  },
+  "benign_fpr": 0.036654062813488694,
+  "attack_detect": 0.978329216258702,
+  "scheme": "group",
+  "fold": 0,
+  "model": "rf",
+  "params": {
+   "max_depth": null,
+   "min_samples_leaf": 1,
+   "max_features": 0.2
+  },
+  "val_f1": 0.8459504797629247,
+  "secs": 218.59778356552124,
+  "test_devices": [
+   "mqtt-broker",
+   "myq-camera",
+   "plug-cameras-dekco-blurams",
+   "plug-cameras-geeni",
+   "plug-motion",
+   "plug-proximity",
+   "rfid-sensor",
+   "sound-sensor"
+  ]
+ },
+ {
+  "macro_f1": 0.6202936857933887,
+  "recall": {
+   "benign": 0.6952696967358593,
+   "bruteforce": 0.019933554817275746,
+   "ddos": 0.8848920863309353,
+   "dos": 0.6966922622563497,
+   "malware": 0.8273787138021813,
+   "mitm": 0.6201081769010499,
+   "recon": 0.7918871252204586
+  },
+  "benign_fpr": 0.30473030326414074,
+  "attack_detect": 0.9794520547945206,
+  "scheme": "group",
+  "fold": 0,
+  "model": "mlp",
+  "params": {
+   "width": 512,
+   "depth": 3,
+   "dropout": 0.1,
+   "lr": 0.001,
+   "wd": 0.0
+  },
+  "val_f1": 0.8205841597735114,
+  "secs": 93.4014527797699,
+  "test_devices": [
+   "mqtt-broker",
+   "myq-camera",
+   "plug-cameras-dekco-blurams",
+   "plug-cameras-geeni",
+   "plug-motion",
+   "plug-proximity",
+   "rfid-sensor",
+   "sound-sensor"
+  ]
+ },
+ {
+  "macro_f1": 0.8674027746884666,
+  "recall": {
+   "benign": 0.9838589856149119,
+   "bruteforce": 0.9915966386554622,
+   "ddos": 0.9539865132883776,
+   "dos": 0.9754065040650407,
+   "malware": 0.436670687575392,
+   "mitm": 0.8904,
+   "recon": 0.9273327828241124
+  },
+  "benign_fpr": 0.016141014385088134,
+  "attack_detect": 0.9881087202718006,
+  "scheme": "group",
+  "fold": 1,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 127,
+   "learning_rate": 0.05,
+   "min_child_samples": 20,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 5.0
+  },
+  "val_f1": 0.9307084023325565,
+  "secs": 131.80058789253235,
+  "test_devices": [
+   "blurams-camera",
+   "proximity-collision-sensor",
+   "steam-sensor",
+   "switch",
+   "ultrasonic-sensor",
+   "vibration-sensor",
+   "weather-sensor",
+   "yi-camera"
+  ]
+ },
+ {
+  "macro_f1": 0.8502488636806039,
+  "recall": {
+   "benign": 0.9886540149929087,
+   "bruteforce": 0.9915966386554622,
+   "ddos": 0.954383181277271,
+   "dos": 0.9721544715447155,
+   "malware": 0.45355850422195415,
+   "mitm": 0.864,
+   "recon": 0.9022846132672723
+  },
+  "benign_fpr": 0.01134598500709124,
+  "attack_detect": 0.9879028106661176,
+  "scheme": "group",
+  "fold": 1,
+  "model": "xgb",
+  "params": {
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "min_child_weight": 1.0,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 1.0
+  },
+  "val_f1": 0.9367213936441402,
+  "secs": 316.27821040153503,
+  "test_devices": [
+   "blurams-camera",
+   "proximity-collision-sensor",
+   "steam-sensor",
+   "switch",
+   "ultrasonic-sensor",
+   "vibration-sensor",
+   "weather-sensor",
+   "yi-camera"
+  ]
+ },
+ {
+  "macro_f1": 0.8696876312771765,
+  "recall": {
+   "benign": 0.9772404943607753,
+   "bruteforce": 0.9915966386554622,
+   "ddos": 0.949821499404998,
+   "dos": 0.9758130081300813,
+   "malware": 0.5078407720144753,
+   "mitm": 0.8424,
+   "recon": 0.9251307459399944
+  },
+  "benign_fpr": 0.02275950563922469,
+  "attack_detect": 0.9823432513126737,
+  "scheme": "group",
+  "fold": 1,
+  "model": "rf",
+  "params": {
+   "max_depth": 20,
+   "min_samples_leaf": 1,
+   "max_features": 0.2
+  },
+  "val_f1": 0.9374341361386449,
+  "secs": 268.9080858230591,
+  "test_devices": [
+   "blurams-camera",
+   "proximity-collision-sensor",
+   "steam-sensor",
+   "switch",
+   "ultrasonic-sensor",
+   "vibration-sensor",
+   "weather-sensor",
+   "yi-camera"
+  ]
+ },
+ {
+  "macro_f1": 0.7308396931429559,
+  "recall": {
+   "benign": 0.760788816100493,
+   "bruteforce": 1.0,
+   "ddos": 0.9232447441491471,
+   "dos": 0.9447154471544715,
+   "malware": 0.4234016887816647,
+   "mitm": 0.864,
+   "recon": 0.8726947426369391
+  },
+  "benign_fpr": 0.239211183899507,
+  "attack_detect": 0.9810563162771543,
+  "scheme": "group",
+  "fold": 1,
+  "model": "mlp",
+  "params": {
+   "width": 512,
+   "depth": 3,
+   "dropout": 0.1,
+   "lr": 0.001,
+   "wd": 0.0
+  },
+  "val_f1": 0.9352960506519044,
+  "secs": 276.7871136665344,
+  "test_devices": [
+   "blurams-camera",
+   "proximity-collision-sensor",
+   "steam-sensor",
+   "switch",
+   "ultrasonic-sensor",
+   "vibration-sensor",
+   "weather-sensor",
+   "yi-camera"
+  ]
+ },
+ {
+  "macro_f1": 0.9238614552436453,
+  "recall": {
+   "benign": 0.9796702615594397,
+   "ddos": 0.9250865596474661,
+   "dos": 0.9411212026307548,
+   "mitm": 0.9550209205020921,
+   "recon": 0.8855721393034826
+  },
+  "benign_fpr": 0.020329738440560307,
+  "attack_detect": 0.9660826594788859,
+  "scheme": "group",
+  "fold": 2,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 127,
+   "learning_rate": 0.05,
+   "min_child_samples": 10,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 5.0
+  },
+  "val_f1": 0.8442969794335021,
+  "secs": 465.4223530292511,
+  "test_devices": [
+   "flame-sensor",
+   "geeni-camera",
+   "light-sensor",
+   "plug-all-rpb",
+   "plug-all-sensors",
+   "plug-cameras-yi",
+   "soil-sensor",
+   "water-sensor"
+  ]
+ },
+ {
+  "macro_f1": 0.9276198175816098,
+  "recall": {
+   "benign": 0.9736581133011033,
+   "ddos": 0.9279194208372679,
+   "dos": 0.9451926088318197,
+   "mitm": 0.946652719665272,
+   "recon": 0.8850746268656716
+  },
+  "benign_fpr": 0.02634188669889674,
+  "attack_detect": 0.9662324049116502,
+  "scheme": "group",
+  "fold": 2,
+  "model": "xgb",
+  "params": {
+   "max_depth": 10,
+   "learning_rate": 0.1,
+   "min_child_weight": 10.0,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 1.0
+  },
+  "val_f1": 0.8398924749678357,
+  "secs": 269.7056610584259,
+  "test_devices": [
+   "flame-sensor",
+   "geeni-camera",
+   "light-sensor",
+   "plug-all-rpb",
+   "plug-all-sensors",
+   "plug-cameras-yi",
+   "soil-sensor",
+   "water-sensor"
+  ]
+ },
+ {
+  "macro_f1": 0.9205557312457003,
+  "recall": {
+   "benign": 0.973224246931945,
+   "ddos": 0.9121813031161473,
+   "dos": 0.9439398684622612,
+   "mitm": 0.944560669456067,
+   "recon": 0.8923714759535655
+  },
+  "benign_fpr": 0.02677575306805504,
+  "attack_detect": 0.9660077867625038,
+  "scheme": "group",
+  "fold": 2,
+  "model": "rf",
+  "params": {
+   "max_depth": 20,
+   "min_samples_leaf": 1,
+   "max_features": 0.2
+  },
+  "val_f1": 0.8447194247549286,
+  "secs": 204.97608923912048,
+  "test_devices": [
+   "flame-sensor",
+   "geeni-camera",
+   "light-sensor",
+   "plug-all-rpb",
+   "plug-all-sensors",
+   "plug-cameras-yi",
+   "soil-sensor",
+   "water-sensor"
+  ]
+ },
+ {
+  "macro_f1": 0.9091487523650243,
+  "recall": {
+   "benign": 0.9539481839593406,
+   "ddos": 0.898961284230406,
+   "dos": 0.9010335108048857,
+   "mitm": 0.9424686192468619,
+   "recon": 0.9232172470978441
+  },
+  "benign_fpr": 0.04605181604065948,
+  "attack_detect": 0.9650344414495358,
+  "scheme": "group",
+  "fold": 2,
+  "model": "mlp",
+  "params": {
+   "width": 256,
+   "depth": 2,
+   "dropout": 0.1,
+   "lr": 0.003,
+   "wd": 0.0001
+  },
+  "val_f1": 0.7244250000234642,
+  "secs": 96.61772441864014,
+  "test_devices": [
+   "flame-sensor",
+   "geeni-camera",
+   "light-sensor",
+   "plug-all-rpb",
+   "plug-all-sensors",
+   "plug-cameras-yi",
+   "soil-sensor",
+   "water-sensor"
+  ]
+ },
+ {
+  "macro_f1": 0.7209362250032603,
+  "recall": {
+   "benign": 0.9652759555672177,
+   "bruteforce": 0.43766937669376693,
+   "ddos": 0.9331175836030206,
+   "dos": 0.9247051708497127,
+   "malware": 0.8934010152284264,
+   "mitm": 0.8783518639633747,
+   "recon": 0.8967661691542289,
+   "web": 0.0
+  },
+  "benign_fpr": 0.0347240444327823,
+  "attack_detect": 0.9319807794981313,
+  "scheme": "group",
+  "fold": 3,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 31,
+   "learning_rate": 0.05,
+   "min_child_samples": 10,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.8701818614551521,
+  "secs": 192.41240072250366,
+  "test_devices": [
+   "ap",
+   "edge1",
+   "gas-sensor",
+   "plug-all-cameras",
+   "plug-rfid",
+   "plug-vibration",
+   "router"
+  ]
+ },
+ {
+  "macro_f1": 0.7170681560378283,
+  "recall": {
+   "benign": 0.977171346103385,
+   "bruteforce": 0.4105691056910569,
+   "ddos": 0.9323984178353111,
+   "dos": 0.9253099485938917,
+   "malware": 0.8838832487309645,
+   "mitm": 0.8279921517331589,
+   "recon": 0.8932421227197347,
+   "web": 0.0
+  },
+  "benign_fpr": 0.02282865389661506,
+  "attack_detect": 0.9226908702616123,
+  "scheme": "group",
+  "fold": 3,
+  "model": "xgb",
+  "params": {
+   "max_depth": 8,
+   "learning_rate": 0.05,
+   "min_child_weight": 10.0,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 1.0
+  },
+  "val_f1": 0.8688632081755427,
+  "secs": 175.7462329864502,
+  "test_devices": [
+   "ap",
+   "edge1",
+   "gas-sensor",
+   "plug-all-cameras",
+   "plug-rfid",
+   "plug-vibration",
+   "router"
+  ]
+ },
+ {
+  "macro_f1": 0.6153528867220378,
+  "recall": {
+   "benign": 0.9097349776961428,
+   "bruteforce": 0.1802168021680217,
+   "ddos": 0.9234088457389428,
+   "dos": 0.8107045660719685,
+   "malware": 0.8270939086294417,
+   "mitm": 0.6873773708306082,
+   "recon": 0.8422470978441128,
+   "web": 0.0
+  },
+  "benign_fpr": 0.09026502230385726,
+  "attack_detect": 0.9317672183662573,
+  "scheme": "group",
+  "fold": 3,
+  "model": "rf",
+  "params": {
+   "max_depth": 40,
+   "min_samples_leaf": 2,
+   "max_features": 0.2
+  },
+  "val_f1": 0.8691923377714103,
+  "secs": 206.6624960899353,
+  "test_devices": [
+   "ap",
+   "edge1",
+   "gas-sensor",
+   "plug-all-cameras",
+   "plug-rfid",
+   "plug-vibration",
+   "router"
+  ]
+ },
+ {
+  "macro_f1": 0.6024524450402102,
+  "recall": {
+   "benign": 0.799877547450363,
+   "bruteforce": 0.6761517615176151,
+   "ddos": 0.8795397339086659,
+   "dos": 0.8161475657695797,
+   "malware": 0.7572969543147208,
+   "mitm": 0.43884892086330934,
+   "recon": 0.8130182421227198,
+   "web": 0.0
+  },
+  "benign_fpr": 0.200122452549637,
+  "attack_detect": 0.8867592098238121,
+  "scheme": "group",
+  "fold": 3,
+  "model": "mlp",
+  "params": {
+   "width": 512,
+   "depth": 3,
+   "dropout": 0.3,
+   "lr": 0.003,
+   "wd": 0.0001
+  },
+  "val_f1": 0.7056243158521117,
+  "secs": 141.66924929618835,
+  "test_devices": [
+   "ap",
+   "edge1",
+   "gas-sensor",
+   "plug-all-cameras",
+   "plug-rfid",
+   "plug-vibration",
+   "router"
+  ]
+ },
+ {
+  "macro_f1": 0.8684451534155339,
+  "recall": {
+   "benign": 0.9605763281180942,
+   "ddos": 0.902218879277924,
+   "dos": 0.9044117647058824,
+   "malware": 0.48428835489833644,
+   "mitm": 0.8910891089108911,
+   "recon": 0.9004854368932039
+  },
+  "benign_fpr": 0.03942367188190577,
+  "attack_detect": 0.9311277382132876,
+  "scheme": "group",
+  "fold": 4,
+  "model": "lgbm",
+  "params": {
+   "num_leaves": 63,
+   "learning_rate": 0.05,
+   "min_child_samples": 10,
+   "colsample_bytree": 0.6,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.7637768120134041,
+  "secs": 144.11541533470154,
+  "test_devices": [
+   "accelerometer-sensor",
+   "dekco-camera",
+   "motion-sensor",
+   "plug-edge1",
+   "plug-flame",
+   "plug-mqtt",
+   "wisenet-camera"
+  ]
+ },
+ {
+  "macro_f1": 0.8679988439360722,
+  "recall": {
+   "benign": 0.9621674180146734,
+   "ddos": 0.9067318540804814,
+   "dos": 0.9044117647058824,
+   "malware": 0.4879852125693161,
+   "mitm": 0.8910891089108911,
+   "recon": 0.8956310679611651
+  },
+  "benign_fpr": 0.037832581985326616,
+  "attack_detect": 0.9300459749391509,
+  "scheme": "group",
+  "fold": 4,
+  "model": "xgb",
+  "params": {
+   "max_depth": 6,
+   "learning_rate": 0.1,
+   "min_child_weight": 10.0,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 0.0
+  },
+  "val_f1": 0.7687375574192106,
+  "secs": 93.93357491493225,
+  "test_devices": [
+   "accelerometer-sensor",
+   "dekco-camera",
+   "motion-sensor",
+   "plug-edge1",
+   "plug-flame",
+   "plug-mqtt",
+   "wisenet-camera"
+  ]
+ },
+ {
+  "macro_f1": 0.8681844629158384,
+  "recall": {
+   "benign": 0.9617254485989569,
+   "ddos": 0.9089883414817601,
+   "dos": 0.9044117647058824,
+   "malware": 0.5268022181146026,
+   "mitm": 0.8851485148514852,
+   "recon": 0.883495145631068
+  },
+  "benign_fpr": 0.03827455140104305,
+  "attack_detect": 0.9262598034796719,
+  "scheme": "group",
+  "fold": 4,
+  "model": "rf",
+  "params": {
+   "max_depth": 40,
+   "min_samples_leaf": 2,
+   "max_features": 0.2
+  },
+  "val_f1": 0.7240314446521093,
+  "secs": 211.65801978111267,
+  "test_devices": [
+   "accelerometer-sensor",
+   "dekco-camera",
+   "motion-sensor",
+   "plug-edge1",
+   "plug-flame",
+   "plug-mqtt",
+   "wisenet-camera"
+  ]
+ },
+ {
+  "macro_f1": 0.6825152144762162,
+  "recall": {
+   "benign": 0.6826659595156015,
+   "ddos": 0.871004136893569,
+   "dos": 0.8287815126050421,
+   "malware": 0.3955637707948244,
+   "mitm": 0.7643564356435644,
+   "recon": 0.7786849073256841
+  },
+  "benign_fpr": 0.3173340404843985,
+  "attack_detect": 0.915352023798792,
+  "scheme": "group",
+  "fold": 4,
+  "model": "mlp",
+  "params": {
+   "width": 512,
+   "depth": 2,
+   "dropout": 0.0,
+   "lr": 0.001,
+   "wd": 0.0
+  },
+  "val_f1": 0.6994128811442701,
+  "secs": 82.70328879356384,
+  "test_devices": [
+   "accelerometer-sensor",
+   "dekco-camera",
+   "motion-sensor",
+   "plug-edge1",
+   "plug-flame",
+   "plug-mqtt",
+   "wisenet-camera"
+  ]
+ }
+]

@@ -1,0 +1,722 @@
+[
+ {
+  "rho": 0.0,
+  "comm": "6h",
+  "method": "pooled",
+  "run": "benign",
+  "fa": 0.07561309523809524,
+  "p_fa_gt": 0.522,
+  "p_fa_gt_1p5": 0.414,
+  "worst_bin": 0.1705833333333333,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.0,
+  "comm": "6h",
+  "method": "hourbin",
+  "run": "benign",
+  "fa": 0.07450545634920636,
+  "p_fa_gt": 0.516,
+  "p_fa_gt_1p5": 0.406,
+  "worst_bin": 0.1716785714285714,
+  "bins_missing": 4.246
+ },
+ {
+  "rho": 0.0,
+  "comm": "6h",
+  "method": "aci",
+  "run": "benign",
+  "fa": 0.049375496031746034,
+  "p_fa_gt": 0.48,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.11329166666666665,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.0,
+  "comm": "6h",
+  "method": "pooled",
+  "run": "attack",
+  "recall": 0.9173548292248478,
+  "recall_last_day": 0.9151702431059483,
+  "fa_after": 0.0753912037037037
+ },
+ {
+  "rho": 0.0,
+  "comm": "6h",
+  "method": "hourbin",
+  "run": "attack",
+  "recall": 0.9133954855398378,
+  "recall_last_day": 0.9116940142052832,
+  "fa_after": 0.07422800925925926
+ },
+ {
+  "rho": 0.0,
+  "comm": "6h",
+  "method": "aci",
+  "run": "attack",
+  "recall": 0.27830176833675413,
+  "recall_last_day": 0.23496383002440915,
+  "fa_after": 0.044202546296296295
+ },
+ {
+  "rho": 0.0,
+  "comm": "1d",
+  "method": "pooled",
+  "run": "benign",
+  "fa": 0.048268849206349204,
+  "p_fa_gt": 0.434,
+  "p_fa_gt_1p5": 0.022,
+  "worst_bin": 0.12103571428571427,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.0,
+  "comm": "1d",
+  "method": "hourbin",
+  "run": "benign",
+  "fa": 0.041386408730158725,
+  "p_fa_gt": 0.216,
+  "p_fa_gt_1p5": 0.01,
+  "worst_bin": 0.08497916666666668,
+  "bins_missing": 0.0
+ },
+ {
+  "rho": 0.0,
+  "comm": "1d",
+  "method": "aci",
+  "run": "benign",
+  "fa": 0.04975644841269842,
+  "p_fa_gt": 0.396,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.11891964285714285,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.0,
+  "comm": "1d",
+  "method": "pooled",
+  "run": "attack",
+  "recall": 0.9216725644852161,
+  "recall_last_day": 0.9221735369032826,
+  "fa_after": 0.048365740740740744
+ },
+ {
+  "rho": 0.0,
+  "comm": "1d",
+  "method": "hourbin",
+  "run": "attack",
+  "recall": 0.9104215409160401,
+  "recall_last_day": 0.9111301366313369,
+  "fa_after": 0.04142245370370371
+ },
+ {
+  "rho": 0.0,
+  "comm": "1d",
+  "method": "aci",
+  "run": "attack",
+  "recall": 0.2996465437506687,
+  "recall_last_day": 0.2517413328023791,
+  "fa_after": 0.04389467592592593
+ },
+ {
+  "rho": 0.0,
+  "comm": "3d",
+  "method": "pooled",
+  "run": "benign",
+  "fa": 0.04971924603174603,
+  "p_fa_gt": 0.468,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.12553571428571428,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.0,
+  "comm": "3d",
+  "method": "hourbin",
+  "run": "benign",
+  "fa": 0.04816121031746032,
+  "p_fa_gt": 0.404,
+  "p_fa_gt_1p5": 0.002,
+  "worst_bin": 0.07435119047619049,
+  "bins_missing": 0.0
+ },
+ {
+  "rho": 0.0,
+  "comm": "3d",
+  "method": "aci",
+  "run": "benign",
+  "fa": 0.04988293650793651,
+  "p_fa_gt": 0.452,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.12064880952380952,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.0,
+  "comm": "3d",
+  "method": "pooled",
+  "run": "attack",
+  "recall": 0.9244206960764728,
+  "recall_last_day": 0.9244167986720406,
+  "fa_after": 0.049574074074074076
+ },
+ {
+  "rho": 0.0,
+  "comm": "3d",
+  "method": "hourbin",
+  "run": "attack",
+  "recall": 0.9280337827009687,
+  "recall_last_day": 0.9281658357743001,
+  "fa_after": 0.048083333333333325
+ },
+ {
+  "rho": 0.0,
+  "comm": "3d",
+  "method": "aci",
+  "run": "attack",
+  "recall": 0.2966911910611896,
+  "recall_last_day": 0.24375401768790572,
+  "fa_after": 0.0440949074074074
+ },
+ {
+  "rho": 0.0,
+  "comm": "7d",
+  "method": "pooled",
+  "run": "benign",
+  "fa": 0.0494578373015873,
+  "p_fa_gt": 0.48,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.12397619047619048,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.0,
+  "comm": "7d",
+  "method": "hourbin",
+  "run": "benign",
+  "fa": 0.04715029761904762,
+  "p_fa_gt": 0.31,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.06580357142857143,
+  "bins_missing": 0.0
+ },
+ {
+  "rho": 0.0,
+  "comm": "7d",
+  "method": "aci",
+  "run": "benign",
+  "fa": 0.0498655753968254,
+  "p_fa_gt": 0.45,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.11983035714285714,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.0,
+  "comm": "7d",
+  "method": "pooled",
+  "run": "attack",
+  "recall": 0.9237753278160682,
+  "recall_last_day": 0.9231557586668031,
+  "fa_after": 0.04920601851851852
+ },
+ {
+  "rho": 0.0,
+  "comm": "7d",
+  "method": "hourbin",
+  "run": "attack",
+  "recall": 0.928122600521924,
+  "recall_last_day": 0.9268998409568433,
+  "fa_after": 0.04694444444444444
+ },
+ {
+  "rho": 0.0,
+  "comm": "7d",
+  "method": "aci",
+  "run": "attack",
+  "recall": 0.2982640179085723,
+  "recall_last_day": 0.24718500399734022,
+  "fa_after": 0.04391898148148148
+ },
+ {
+  "rho": 0.9,
+  "comm": "6h",
+  "method": "pooled",
+  "run": "benign",
+  "fa": 0.1290029761904762,
+  "p_fa_gt": 0.632,
+  "p_fa_gt_1p5": 0.522,
+  "worst_bin": 0.2563482142857143,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.9,
+  "comm": "6h",
+  "method": "hourbin",
+  "run": "benign",
+  "fa": 0.13887648809523814,
+  "p_fa_gt": 0.698,
+  "p_fa_gt_1p5": 0.568,
+  "worst_bin": 0.2918809523809524,
+  "bins_missing": 4.252
+ },
+ {
+  "rho": 0.9,
+  "comm": "6h",
+  "method": "aci",
+  "run": "benign",
+  "fa": 0.04872371031746032,
+  "p_fa_gt": 0.55,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.10723214285714286,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.9,
+  "comm": "6h",
+  "method": "pooled",
+  "run": "attack",
+  "recall": 0.9256210394430525,
+  "recall_last_day": 0.9251657411511769,
+  "fa_after": 0.1276875
+ },
+ {
+  "rho": 0.9,
+  "comm": "6h",
+  "method": "hourbin",
+  "run": "attack",
+  "recall": 0.9279795684194739,
+  "recall_last_day": 0.9277206495617695,
+  "fa_after": 0.13763310185185185
+ },
+ {
+  "rho": 0.9,
+  "comm": "6h",
+  "method": "aci",
+  "run": "attack",
+  "recall": 0.2828461307817637,
+  "recall_last_day": 0.22828910366744465,
+  "fa_after": 0.04301273148148148
+ },
+ {
+  "rho": 0.9,
+  "comm": "1d",
+  "method": "pooled",
+  "run": "benign",
+  "fa": 0.06021428571428571,
+  "p_fa_gt": 0.506,
+  "p_fa_gt_1p5": 0.276,
+  "worst_bin": 0.1446011904761905,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.9,
+  "comm": "1d",
+  "method": "hourbin",
+  "run": "benign",
+  "fa": 0.11339037698412699,
+  "p_fa_gt": 0.918,
+  "p_fa_gt_1p5": 0.742,
+  "worst_bin": 0.28296428571428567,
+  "bins_missing": 0.0
+ },
+ {
+  "rho": 0.9,
+  "comm": "1d",
+  "method": "aci",
+  "run": "benign",
+  "fa": 0.04897867063492063,
+  "p_fa_gt": 0.4,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.11801190476190476,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.9,
+  "comm": "1d",
+  "method": "pooled",
+  "run": "attack",
+  "recall": 0.9170167268658517,
+  "recall_last_day": 0.9163331228378996,
+  "fa_after": 0.06018865740740742
+ },
+ {
+  "rho": 0.9,
+  "comm": "1d",
+  "method": "hourbin",
+  "run": "attack",
+  "recall": 0.9300385130005234,
+  "recall_last_day": 0.929503482458279,
+  "fa_after": 0.11315277777777777
+ },
+ {
+  "rho": 0.9,
+  "comm": "1d",
+  "method": "aci",
+  "run": "attack",
+  "recall": 0.3123743414414183,
+  "recall_last_day": 0.24981878479399763,
+  "fa_after": 0.04209143518518518
+ },
+ {
+  "rho": 0.9,
+  "comm": "3d",
+  "method": "pooled",
+  "run": "benign",
+  "fa": 0.052904265873015874,
+  "p_fa_gt": 0.494,
+  "p_fa_gt_1p5": 0.196,
+  "worst_bin": 0.13523511904761903,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.9,
+  "comm": "3d",
+  "method": "hourbin",
+  "run": "benign",
+  "fa": 0.07127926587301588,
+  "p_fa_gt": 0.762,
+  "p_fa_gt_1p5": 0.404,
+  "worst_bin": 0.15919047619047622,
+  "bins_missing": 0.0
+ },
+ {
+  "rho": 0.9,
+  "comm": "3d",
+  "method": "aci",
+  "run": "benign",
+  "fa": 0.049308531746031746,
+  "p_fa_gt": 0.382,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.12075,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.9,
+  "comm": "3d",
+  "method": "pooled",
+  "run": "attack",
+  "recall": 0.9229737990139179,
+  "recall_last_day": 0.9244443224185085,
+  "fa_after": 0.052879629629629624
+ },
+ {
+  "rho": 0.9,
+  "comm": "3d",
+  "method": "hourbin",
+  "run": "attack",
+  "recall": 0.9288462035858205,
+  "recall_last_day": 0.9305620827336747,
+  "fa_after": 0.07098263888888888
+ },
+ {
+  "rho": 0.9,
+  "comm": "3d",
+  "method": "aci",
+  "run": "attack",
+  "recall": 0.30904206224527864,
+  "recall_last_day": 0.24554155683092804,
+  "fa_after": 0.042763888888888886
+ },
+ {
+  "rho": 0.9,
+  "comm": "7d",
+  "method": "pooled",
+  "run": "benign",
+  "fa": 0.05191021825396825,
+  "p_fa_gt": 0.506,
+  "p_fa_gt_1p5": 0.104,
+  "worst_bin": 0.13337797619047617,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.9,
+  "comm": "7d",
+  "method": "hourbin",
+  "run": "benign",
+  "fa": 0.058608630952380954,
+  "p_fa_gt": 0.646,
+  "p_fa_gt_1p5": 0.172,
+  "worst_bin": 0.1170922619047619,
+  "bins_missing": 0.0
+ },
+ {
+  "rho": 0.9,
+  "comm": "7d",
+  "method": "aci",
+  "run": "benign",
+  "fa": 0.04929910714285714,
+  "p_fa_gt": 0.382,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.1202142857142857,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.9,
+  "comm": "7d",
+  "method": "pooled",
+  "run": "attack",
+  "recall": 0.9218862839589584,
+  "recall_last_day": 0.9198366503894393,
+  "fa_after": 0.052070601851851854
+ },
+ {
+  "rho": 0.9,
+  "comm": "7d",
+  "method": "hourbin",
+  "run": "attack",
+  "recall": 0.9276445442674095,
+  "recall_last_day": 0.9260975244049091,
+  "fa_after": 0.0579212962962963
+ },
+ {
+  "rho": 0.9,
+  "comm": "7d",
+  "method": "aci",
+  "run": "attack",
+  "recall": 0.31057867625016544,
+  "recall_last_day": 0.25006143421567645,
+  "fa_after": 0.04257291666666666
+ },
+ {
+  "rho": 0.99,
+  "comm": "6h",
+  "method": "pooled",
+  "run": "benign",
+  "fa": 0.3110426587301587,
+  "p_fa_gt": 0.852,
+  "p_fa_gt_1p5": 0.788,
+  "worst_bin": 0.494639880952381,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.99,
+  "comm": "6h",
+  "method": "hourbin",
+  "run": "benign",
+  "fa": 0.3267514880952381,
+  "p_fa_gt": 0.88,
+  "p_fa_gt_1p5": 0.818,
+  "worst_bin": 0.5198809523809523,
+  "bins_missing": 4.254
+ },
+ {
+  "rho": 0.99,
+  "comm": "6h",
+  "method": "aci",
+  "run": "benign",
+  "fa": 0.047473214285714285,
+  "p_fa_gt": 0.57,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.10311011904761905,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.99,
+  "comm": "6h",
+  "method": "pooled",
+  "run": "attack",
+  "recall": 0.9632598880208156,
+  "recall_last_day": 0.9637410652349405,
+  "fa_after": 0.3120474537037037
+ },
+ {
+  "rho": 0.99,
+  "comm": "6h",
+  "method": "hourbin",
+  "run": "attack",
+  "recall": 0.9648100613717421,
+  "recall_last_day": 0.9652429800176129,
+  "fa_after": 0.3275439814814815
+ },
+ {
+  "rho": 0.99,
+  "comm": "6h",
+  "method": "aci",
+  "run": "attack",
+  "recall": 0.251951232063006,
+  "recall_last_day": 0.19259078193988818,
+  "fa_after": 0.0415625
+ },
+ {
+  "rho": 0.99,
+  "comm": "1d",
+  "method": "pooled",
+  "run": "benign",
+  "fa": 0.16298462301587302,
+  "p_fa_gt": 0.7,
+  "p_fa_gt_1p5": 0.626,
+  "worst_bin": 0.30932738095238094,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.99,
+  "comm": "1d",
+  "method": "hourbin",
+  "run": "benign",
+  "fa": 0.31427083333333333,
+  "p_fa_gt": 0.948,
+  "p_fa_gt_1p5": 0.908,
+  "worst_bin": 0.5638035714285714,
+  "bins_missing": 0.0
+ },
+ {
+  "rho": 0.99,
+  "comm": "1d",
+  "method": "aci",
+  "run": "benign",
+  "fa": 0.04669990079365079,
+  "p_fa_gt": 0.452,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.11670238095238095,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.99,
+  "comm": "1d",
+  "method": "pooled",
+  "run": "attack",
+  "recall": 0.9391920266896921,
+  "recall_last_day": 0.9392340536106926,
+  "fa_after": 0.1610462962962963
+ },
+ {
+  "rho": 0.99,
+  "comm": "1d",
+  "method": "hourbin",
+  "run": "attack",
+  "recall": 0.9666389261670933,
+  "recall_last_day": 0.9674443423049108,
+  "fa_after": 0.30937615740740737
+ },
+ {
+  "rho": 0.99,
+  "comm": "1d",
+  "method": "aci",
+  "run": "attack",
+  "recall": 0.3305102606314431,
+  "recall_last_day": 0.2315987633329763,
+  "fa_after": 0.03756597222222223
+ },
+ {
+  "rho": 0.99,
+  "comm": "3d",
+  "method": "pooled",
+  "run": "benign",
+  "fa": 0.08602529761904762,
+  "p_fa_gt": 0.574,
+  "p_fa_gt_1p5": 0.424,
+  "worst_bin": 0.19590476190476186,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.99,
+  "comm": "3d",
+  "method": "hourbin",
+  "run": "benign",
+  "fa": 0.14642609126984127,
+  "p_fa_gt": 0.81,
+  "p_fa_gt_1p5": 0.722,
+  "worst_bin": 0.29991964285714284,
+  "bins_missing": 0.0
+ },
+ {
+  "rho": 0.99,
+  "comm": "3d",
+  "method": "aci",
+  "run": "benign",
+  "fa": 0.046598710317460316,
+  "p_fa_gt": 0.3,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.12196428571428572,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.99,
+  "comm": "3d",
+  "method": "pooled",
+  "run": "attack",
+  "recall": 0.921802051767964,
+  "recall_last_day": 0.9203458801857536,
+  "fa_after": 0.08482638888888888
+ },
+ {
+  "rho": 0.99,
+  "comm": "3d",
+  "method": "hourbin",
+  "run": "attack",
+  "recall": 0.9428920282063882,
+  "recall_last_day": 0.9419116846915638,
+  "fa_after": 0.14455902777777777
+ },
+ {
+  "rho": 0.99,
+  "comm": "3d",
+  "method": "aci",
+  "run": "attack",
+  "recall": 0.36543995341214,
+  "recall_last_day": 0.24433017363061363,
+  "fa_after": 0.03660069444444444
+ },
+ {
+  "rho": 0.99,
+  "comm": "7d",
+  "method": "pooled",
+  "run": "benign",
+  "fa": 0.06789831349206349,
+  "p_fa_gt": 0.52,
+  "p_fa_gt_1p5": 0.354,
+  "worst_bin": 0.16216071428571427,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.99,
+  "comm": "7d",
+  "method": "hourbin",
+  "run": "benign",
+  "fa": 0.0927718253968254,
+  "p_fa_gt": 0.674,
+  "p_fa_gt_1p5": 0.498,
+  "worst_bin": 0.19527678571428572,
+  "bins_missing": 0.0
+ },
+ {
+  "rho": 0.99,
+  "comm": "7d",
+  "method": "aci",
+  "run": "benign",
+  "fa": 0.04625595238095238,
+  "p_fa_gt": 0.244,
+  "p_fa_gt_1p5": 0.0,
+  "worst_bin": 0.1203720238095238,
+  "bins_missing": null
+ },
+ {
+  "rho": 0.99,
+  "comm": "7d",
+  "method": "pooled",
+  "run": "attack",
+  "recall": 0.9241778416029549,
+  "recall_last_day": 0.9231163448393035,
+  "fa_after": 0.0683935185185185
+ },
+ {
+  "rho": 0.99,
+  "comm": "7d",
+  "method": "hourbin",
+  "run": "attack",
+  "recall": 0.9294909558275226,
+  "recall_last_day": 0.929353338074617,
+  "fa_after": 0.09281597222222222
+ },
+ {
+  "rho": 0.99,
+  "comm": "7d",
+  "method": "aci",
+  "run": "attack",
+  "recall": 0.36752356234139477,
+  "recall_last_day": 0.24872272132822676,
+  "fa_after": 0.03558680555555556
+ }
+]

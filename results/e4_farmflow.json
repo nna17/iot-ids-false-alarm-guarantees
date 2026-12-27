@@ -1,0 +1,1696 @@
+[
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 34.509803921568626,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 4.842720314843489,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 34.509803921568626,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 4.842720314843489,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 34.509803921568626,
+  "certified": false,
+  "floor": 34.509803921568626,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 6.047015097660076,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 69.01960784313725,
+  "certified": true,
+  "floor": 34.509803921568626,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 24.338772962537544,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 172.54901960784312,
+  "certified": true,
+  "floor": 34.509803921568626,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 24.338772962537544,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 1037.9979191287764,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 19.521593831271197,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 1037.9979191287764,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 19.521593831271197,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 1037.9979191287764,
+  "certified": false,
+  "floor": 1037.9979191287764,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 24.338772962537544,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 2075.995838257553,
+  "certified": false,
+  "floor": 1037.9979191287764,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 24.338772962537544,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 5189.989595643882,
+  "certified": false,
+  "floor": 1037.9979191287764,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 24.338772962537544,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 28.0353982300885,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 5.783525106048689,
+  "alert_recall": {
+   "Arp_Spoofing": 0.9473684210526315,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 28.0353982300885,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 6.724329897253889,
+  "alert_recall": {
+   "Arp_Spoofing": 0.9473684210526315,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 28.0353982300885,
+  "certified": true,
+  "floor": 28.0353982300885,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 3.628936314000134,
+  "alert_recall": {
+   "Arp_Spoofing": 0.8947368421052632,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 56.070796460177,
+  "certified": true,
+  "floor": 28.0353982300885,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 18.828227066127006,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 140.1769911504425,
+  "certified": true,
+  "floor": 28.0353982300885,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 18.828227066127006,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 385.56803196803196,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 15.215342717677247,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 385.56803196803196,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 16.419637500493835,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": 385.56803196803196,
+  "certified": false,
+  "floor": 385.56803196803196,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 18.828227066127006,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": 771.1360639360639,
+  "certified": false,
+  "floor": 385.56803196803196,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 18.828227066127006,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": 1927.8401598401597,
+  "certified": true,
+  "floor": 385.56803196803196,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 4.293611351458004e-06,
+  "false_alerts_per_day": 18.828227066127006,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 0.9998895027624309,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "kind": "edge",
+  "latency_batch_us": 55.51915999967605,
+  "latency_single_ms": 0.6571910000639036,
+  "model_bytes": 3844368,
+  "train_s": 243.74852538108826,
+  "n_features": 55
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 12.151898734177218,
+  "n_day": 17280.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 18.778338664729713,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 12.151898734177218,
+  "n_day": 17280.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 18.778338664729713,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 12.151898734177218,
+  "certified": true,
+  "floor": 12.151898734177218,
+  "n_day": 17280.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 24.303797468354436,
+  "certified": true,
+  "floor": 12.151898734177218,
+  "n_day": 17280.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 60.75949367088609,
+  "certified": true,
+  "floor": 12.151898734177218,
+  "n_day": 17280.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 18.778338664729713,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 151.6881003611011,
+  "n_day": 17280.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 4.232510828642189,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 151.6881003611011,
+  "n_day": 17280.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 4.232510828642189,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 151.6881003611011,
+  "certified": false,
+  "floor": 151.6881003611011,
+  "n_day": 17280.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 4.232510828642189,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 303.3762007222022,
+  "certified": true,
+  "floor": 151.6881003611011,
+  "n_day": 17280.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 4.232510828642189,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 758.4405018055055,
+  "certified": true,
+  "floor": 151.6881003611011,
+  "n_day": 17280.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 4.232510828642189,
+  "alert_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 11.294117647058824,
+  "n_day": 3456.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 18.778338664729713,
+  "alert_recall": {
+   "Arp_Spoofing": 0.9,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 11.294117647058824,
+  "n_day": 3456.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 18.778338664729713,
+  "alert_recall": {
+   "Arp_Spoofing": 0.9,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 11.294117647058824,
+  "certified": true,
+  "floor": 11.294117647058824,
+  "n_day": 3456.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "Arp_Spoofing": 0.8,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 22.58823529411765,
+  "certified": true,
+  "floor": 11.294117647058824,
+  "n_day": 3456.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "Arp_Spoofing": 0.8,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 56.47058823529412,
+  "certified": true,
+  "floor": 11.294117647058824,
+  "n_day": 3456.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 18.778338664729713,
+  "alert_recall": {
+   "Arp_Spoofing": 0.9,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 135.11607932297588,
+  "n_day": 3456.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 4.232510828642189,
+  "alert_recall": {
+   "Arp_Spoofing": 0.8,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 135.11607932297588,
+  "n_day": 3456.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 4.232510828642189,
+  "alert_recall": {
+   "Arp_Spoofing": 0.8,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": 135.11607932297588,
+  "certified": false,
+  "floor": 135.11607932297588,
+  "n_day": 3456.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 4.232510828642189,
+  "alert_recall": {
+   "Arp_Spoofing": 0.9,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": 270.23215864595176,
+  "certified": true,
+  "floor": 135.11607932297588,
+  "n_day": 3456.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 4.232510828642189,
+  "alert_recall": {
+   "Arp_Spoofing": 0.8,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": 675.5803966148794,
+  "certified": true,
+  "floor": 135.11607932297588,
+  "n_day": 3456.0,
+  "entities": 12,
+  "q": 0.9991531429264348,
+  "false_alerts_per_day": 4.232510828642189,
+  "alert_recall": {
+   "Arp_Spoofing": 0.8,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 1.0,
+   "MQTT_Flood": 0.9999343530493009,
+   "Port_Scanning": 0.9861431870669746,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 216.98630136986304,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 216.98630136986304,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 216.98630136986304,
+  "certified": true,
+  "floor": 216.98630136986304,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 433.9726027397261,
+  "certified": true,
+  "floor": 216.98630136986304,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 1084.9315068493152,
+  "certified": true,
+  "floor": 216.98630136986304,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": Infinity,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": Infinity,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": Infinity,
+  "certified": false,
+  "floor": Infinity,
+  "n_day": 15840.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 105.6,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 105.6,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 105.6,
+  "certified": true,
+  "floor": 105.6,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 211.2,
+  "certified": true,
+  "floor": 105.6,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 300.0,
+  "mode": "pooled",
+  "budget": 528.0,
+  "certified": true,
+  "floor": 105.6,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": Infinity,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": Infinity,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 300.0,
+  "mode": "per_entity",
+  "budget": Infinity,
+  "certified": false,
+  "floor": Infinity,
+  "n_day": 3168.0,
+  "entities": 11,
+  "q": 0.9999940309173156,
+  "false_alerts_per_day": 35.0927643106587,
+  "alert_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 1.0,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "record_recall": {
+   "Arp_Spoofing": 0.47368421052631576,
+   "HTTP_Flood": 0.723229417096914,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9944120993107141,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 1.0,
+   "UDP_Flood": 1.0
+  },
+  "ttfa_median_s": 0.0
+ }
+]

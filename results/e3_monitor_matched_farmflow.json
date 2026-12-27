@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "real",
+  "detector": "martingale_auto",
+  "threshold": 0.5077057309101631,
+  "n_cal": 15,
+  "n_check": 17,
+  "nominal_false": 0.03125,
+  "matched_false_check": 0.11764705882352941,
+  "detected": 1.0,
+  "streams": 1,
+  "median_delay": 12.0
+ },
+ {
+  "kind": "real",
+  "detector": "martingale",
+  "threshold": 7.070908219347143,
+  "n_cal": 15,
+  "n_check": 17,
+  "nominal_false": 0.09375,
+  "matched_false_check": 0.0,
+  "detected": 1.0,
+  "streams": 1,
+  "median_delay": 76.0
+ },
+ {
+  "kind": "real",
+  "detector": "cusum",
+  "threshold": 441.83669958013286,
+  "n_cal": 15,
+  "n_check": 17,
+  "nominal_false": 0.5625,
+  "matched_false_check": 0.0,
+  "detected": 0.0,
+  "streams": 1,
+  "median_delay": null
+ },
+ {
+  "kind": "real",
+  "detector": "ks_all",
+  "threshold": 8.83823046564783,
+  "n_cal": 15,
+  "n_check": 17,
+  "nominal_false": 0.09375,
+  "matched_false_check": 0.058823529411764705,
+  "detected": 1.0,
+  "streams": 1,
+  "median_delay": 103.0
+ }
+]

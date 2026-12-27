@@ -1,0 +1,590 @@
+[
+ {
+  "part": "A",
+  "kind": "crosstab",
+  "table": {
+   "Arp_Spoofing": {
+    "Arp_Spoofing": 149,
+    "HTTP_Flood": 0,
+    "ICMP_Flood": 0,
+    "MQTT_Flood": 0,
+    "Port_Scanning": 0,
+    "TCP_Flood": 0,
+    "UDP_Flood": 0,
+    "benign": 0
+   },
+   "HTTP_Flood": {
+    "Arp_Spoofing": 0,
+    "HTTP_Flood": 105812,
+    "ICMP_Flood": 0,
+    "MQTT_Flood": 0,
+    "Port_Scanning": 0,
+    "TCP_Flood": 0,
+    "UDP_Flood": 0,
+    "benign": 0
+   },
+   "ICMP_Flood": {
+    "Arp_Spoofing": 0,
+    "HTTP_Flood": 0,
+    "ICMP_Flood": 5,
+    "MQTT_Flood": 0,
+    "Port_Scanning": 0,
+    "TCP_Flood": 0,
+    "UDP_Flood": 0,
+    "benign": 0
+   },
+   "MQTT_Flood": {
+    "Arp_Spoofing": 0,
+    "HTTP_Flood": 0,
+    "ICMP_Flood": 0,
+    "MQTT_Flood": 125329,
+    "Port_Scanning": 0,
+    "TCP_Flood": 0,
+    "UDP_Flood": 0,
+    "benign": 0
+   },
+   "Port_Scanning": {
+    "Arp_Spoofing": 0,
+    "HTTP_Flood": 0,
+    "ICMP_Flood": 0,
+    "MQTT_Flood": 0,
+    "Port_Scanning": 10559,
+    "TCP_Flood": 0,
+    "UDP_Flood": 0,
+    "benign": 0
+   },
+   "TCP_Flood": {
+    "Arp_Spoofing": 0,
+    "HTTP_Flood": 0,
+    "ICMP_Flood": 0,
+    "MQTT_Flood": 0,
+    "Port_Scanning": 0,
+    "TCP_Flood": 122659,
+    "UDP_Flood": 0,
+    "benign": 0
+   },
+   "UDP_Flood": {
+    "Arp_Spoofing": 0,
+    "HTTP_Flood": 0,
+    "ICMP_Flood": 0,
+    "MQTT_Flood": 0,
+    "Port_Scanning": 0,
+    "TCP_Flood": 0,
+    "UDP_Flood": 144568,
+    "benign": 0
+   },
+   "benign": {
+    "Arp_Spoofing": 2254,
+    "HTTP_Flood": 175,
+    "ICMP_Flood": 100,
+    "MQTT_Flood": 49,
+    "Port_Scanning": 1299,
+    "TCP_Flood": 97,
+    "UDP_Flood": 69,
+    "benign": 8438
+   }
+  }
+ },
+ {
+  "macro_f1": 0.5806140312543815,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.2785862785862786,
+   "HTTP_Flood": 0.9004104354389773,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9517068112936673,
+   "Port_Scanning": 0.5451096121416527,
+   "TCP_Flood": 0.9638711254124068,
+   "UDP_Flood": 0.9581014277318768,
+   "benign": 0.061611374407582936
+  },
+  "vs_corrected_macro_f1": 0.5715449532386256,
+  "vs_corrected_recall": {
+   "Arp_Spoofing": 0.8823529411764706,
+   "HTTP_Flood": 0.9009826152683296,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9518966136173268,
+   "Port_Scanning": 0.6107954545454546,
+   "TCP_Flood": 0.964729867482161,
+   "UDP_Flood": 0.9583621524415549,
+   "benign": 0.06918744971842317
+  },
+  "part": "A",
+  "labels": "capture",
+  "fingerprints": true,
+  "split": "random"
+ },
+ {
+  "macro_f1": 0.38554066365998446,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 0.39998819687610654,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.5727233202902913,
+   "Port_Scanning": 0.03375527426160337,
+   "TCP_Flood": 0.6523555617108695,
+   "UDP_Flood": 0.8768882529555264
+  },
+  "vs_corrected_macro_f1": 0.34189559372787837,
+  "vs_corrected_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 0.40023229260994525,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.5729271230676571,
+   "Port_Scanning": 0.15384615384615385,
+   "TCP_Flood": 0.6529857644666297,
+   "UDP_Flood": 0.8772057443213817,
+   "benign": 0.6378048780487805
+  },
+  "part": "A",
+  "labels": "capture",
+  "fingerprints": true,
+  "split": "month 2022-08"
+ },
+ {
+  "macro_f1": 0.2830778589035267,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "UDP_Flood",
+   "benign"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.00949667616334283,
+   "HTTP_Flood": 0.9954504094631483,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.7789515123679549,
+   "Port_Scanning": 0.0,
+   "UDP_Flood": 0.945151546006856,
+   "benign": 0.0
+  },
+  "vs_corrected_macro_f1": 0.2810991431374249,
+  "vs_corrected_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.7793094394118419,
+   "Port_Scanning": 0.0,
+   "UDP_Flood": 0.9454557804646108,
+   "benign": 0.0
+  },
+  "part": "A",
+  "labels": "capture",
+  "fingerprints": true,
+  "split": "month 2022-09"
+ },
+ {
+  "macro_f1": 0.31638869736829,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.013146362839614373,
+   "HTTP_Flood": 0.7517667517667518,
+   "ICMP_Flood": 0.021739130434782608,
+   "MQTT_Flood": 0.8041919141750273,
+   "Port_Scanning": 9.724788485850433e-05,
+   "TCP_Flood": 0.04719700879986907,
+   "UDP_Flood": 0.8504847876964226
+  },
+  "vs_corrected_macro_f1": 0.285002348370447,
+  "vs_corrected_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 0.7528175279899162,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.8043836814180395,
+   "Port_Scanning": 0.0,
+   "TCP_Flood": 0.04711098794512956,
+   "UDP_Flood": 0.8507961996520809,
+   "benign": 0.1685205784204672
+  },
+  "part": "A",
+  "labels": "capture",
+  "fingerprints": true,
+  "split": "month 2022-10"
+ },
+ {
+  "macro_f1": 0.4385629749387119,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 0.9047821566959645,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.4288278943588925,
+   "Port_Scanning": 0.6022727272727273,
+   "TCP_Flood": 0.8585520952225665,
+   "UDP_Flood": 0.4738880818980425,
+   "benign": 0.3345352564102564
+  },
+  "part": "A",
+  "labels": "corrected",
+  "fingerprints": true,
+  "split": "random"
+ },
+ {
+  "macro_f1": 0.33064286048982483,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 0.2942241820544116,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.679482031720538,
+   "Port_Scanning": 1.0,
+   "TCP_Flood": 0.5249815122943243,
+   "UDP_Flood": 0.9670311620048808,
+   "benign": 0.03902439024390244
+  },
+  "part": "A",
+  "labels": "corrected",
+  "fingerprints": true,
+  "split": "month 2022-08"
+ },
+ {
+  "macro_f1": 0.20092605404255995,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "UDP_Flood",
+   "benign"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.06137586976499934,
+   "Port_Scanning": 0.3802083333333333,
+   "UDP_Flood": 1.0,
+   "benign": 0.0004055561188279428
+  },
+  "part": "A",
+  "labels": "corrected",
+  "fingerprints": true,
+  "split": "month 2022-09"
+ },
+ {
+  "macro_f1": 0.12102602680083137,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 0.0035960554608141172,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9968006676867437,
+   "Port_Scanning": 0.0,
+   "TCP_Flood": 0.18775114313426633,
+   "UDP_Flood": 0.1641910879164994,
+   "benign": 0.0011123470522803114
+  },
+  "part": "A",
+  "labels": "corrected",
+  "fingerprints": true,
+  "split": "month 2022-10"
+ },
+ {
+  "macro_f1": 0.5585135846312848,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.08523908523908524,
+   "HTTP_Flood": 0.8996556116431571,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.934080395597384,
+   "Port_Scanning": 0.7677065767284992,
+   "TCP_Flood": 0.8971121339252983,
+   "UDP_Flood": 0.7413834825595464,
+   "benign": 0.20616113744075829
+  },
+  "vs_corrected_macro_f1": 0.5494298354000355,
+  "vs_corrected_recall": {
+   "Arp_Spoofing": 0.058823529411764705,
+   "HTTP_Flood": 0.9004157218442933,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.9341869091779347,
+   "Port_Scanning": 0.8323863636363636,
+   "TCP_Flood": 0.8980632008154944,
+   "UDP_Flood": 0.7415963480426062,
+   "benign": 0.1830249396621078
+  },
+  "part": "A",
+  "labels": "capture",
+  "fingerprints": false,
+  "split": "random"
+ },
+ {
+  "macro_f1": 0.4402371779527136,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.023923444976076555,
+   "HTTP_Flood": 0.4827674391155526,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.7166817163305575,
+   "Port_Scanning": 0.0,
+   "TCP_Flood": 0.9606444613715578,
+   "UDP_Flood": 0.9010367798836555
+  },
+  "vs_corrected_macro_f1": 0.4216172869156198,
+  "vs_corrected_recall": {
+   "Arp_Spoofing": 0.2631578947368421,
+   "HTTP_Flood": 0.4828733414701366,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.7168406611791475,
+   "Port_Scanning": 0.0,
+   "TCP_Flood": 0.9617073396191532,
+   "UDP_Flood": 0.9013398723484137,
+   "benign": 0.004878048780487805
+  },
+  "part": "A",
+  "labels": "capture",
+  "fingerprints": false,
+  "split": "month 2022-08"
+ },
+ {
+  "macro_f1": 0.37857640697140094,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "UDP_Flood",
+   "benign"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.13485280151946819,
+   "HTTP_Flood": 0.9736123748862603,
+   "ICMP_Flood": 0.041666666666666664,
+   "MQTT_Flood": 0.7414867790827373,
+   "Port_Scanning": 0.49227974568574023,
+   "UDP_Flood": 0.9993890642500763,
+   "benign": 0.0
+  },
+  "vs_corrected_macro_f1": 0.36417048466960306,
+  "vs_corrected_recall": {
+   "Arp_Spoofing": 1.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.7417618484967835,
+   "Port_Scanning": 0.6861979166666666,
+   "UDP_Flood": 1.0,
+   "benign": 0.0
+  },
+  "part": "A",
+  "labels": "capture",
+  "fingerprints": false,
+  "split": "month 2022-09"
+ },
+ {
+  "macro_f1": 0.3042503524298259,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 0.7305657305657306,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.5662858845733585,
+   "Port_Scanning": 0.000583487309151026,
+   "TCP_Flood": 0.3994561454307404,
+   "UDP_Flood": 0.522567703109328
+  },
+  "vs_corrected_macro_f1": 0.3201203502540148,
+  "vs_corrected_recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 0.7316860680655446,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.5663613059634759,
+   "Port_Scanning": 0.0,
+   "TCP_Flood": 0.39962462367893986,
+   "UDP_Flood": 0.5227485614880235,
+   "benign": 0.3615127919911012
+  },
+  "part": "A",
+  "labels": "capture",
+  "fingerprints": false,
+  "split": "month 2022-10"
+ },
+ {
+  "macro_f1": 0.4650578321110038,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 0.8343729326150647,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.7467884784169792,
+   "Port_Scanning": 0.5757575757575758,
+   "TCP_Flood": 0.6725501385944889,
+   "UDP_Flood": 0.5747734661409698,
+   "benign": 0.6077724358974359
+  },
+  "part": "A",
+  "labels": "corrected",
+  "fingerprints": false,
+  "split": "random"
+ },
+ {
+  "macro_f1": 0.3465939133447579,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 0.6868183786763259,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.5279729639295991,
+   "Port_Scanning": 0.0,
+   "TCP_Flood": 0.739415788500647,
+   "UDP_Flood": 0.7372231086915713,
+   "benign": 0.2597560975609756
+  },
+  "part": "A",
+  "labels": "corrected",
+  "fingerprints": false,
+  "split": "month 2022-08"
+ },
+ {
+  "macro_f1": 0.24393715107806752,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "UDP_Flood",
+   "benign"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 1.0,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.35545490350531705,
+   "Port_Scanning": 0.0,
+   "UDP_Flood": 1.0,
+   "benign": 0.0010138902970698571
+  },
+  "part": "A",
+  "labels": "corrected",
+  "fingerprints": false,
+  "split": "month 2022-09"
+ },
+ {
+  "macro_f1": 0.4384495739183254,
+  "classes": [
+   "Arp_Spoofing",
+   "HTTP_Flood",
+   "ICMP_Flood",
+   "MQTT_Flood",
+   "Port_Scanning",
+   "TCP_Flood",
+   "UDP_Flood",
+   "benign"
+  ],
+  "recall": {
+   "Arp_Spoofing": 0.0,
+   "HTTP_Flood": 0.8976792466819901,
+   "ICMP_Flood": 0.0,
+   "MQTT_Flood": 0.7599109751008485,
+   "Port_Scanning": 0.15668202764976957,
+   "TCP_Flood": 0.5564009220653255,
+   "UDP_Flood": 0.8579887595343235,
+   "benign": 0.57119021134594
+  },
+  "part": "A",
+  "labels": "corrected",
+  "fingerprints": false,
+  "split": "month 2022-10"
+ }
+]

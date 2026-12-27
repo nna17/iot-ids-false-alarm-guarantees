@@ -1,0 +1,4240 @@
+[
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 72.2257053291536,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.967741935483871,
+   "ddos": 0.8914285714285715,
+   "dos": 0.9260204081632653,
+   "malware": 0.9716312056737588,
+   "mitm": 0.9136490250696379,
+   "recon": 0.6849865951742627
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 72.2257053291536,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 73.59454855195911,
+  "alert_recall": {
+   "bruteforce": 0.9838709677419355,
+   "ddos": 0.9171428571428571,
+   "dos": 0.9591836734693877,
+   "malware": 0.9858156028368794,
+   "mitm": 0.947075208913649,
+   "recon": 0.7198391420911529
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 72.2257053291536,
+  "certified": false,
+  "floor": 72.2257053291536,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 142.88083564097275,
+  "alert_recall": {
+   "bruteforce": 0.9838709677419355,
+   "ddos": 0.9228571428571428,
+   "dos": 0.9668367346938775,
+   "malware": 0.9858156028368794,
+   "mitm": 0.9805013927576601,
+   "recon": 0.7546916890080428
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 144.4514106583072,
+  "certified": true,
+  "floor": 72.2257053291536,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 142.88083564097275,
+  "alert_recall": {
+   "bruteforce": 0.9838709677419355,
+   "ddos": 0.9228571428571428,
+   "dos": 0.9668367346938775,
+   "malware": 0.9858156028368794,
+   "mitm": 0.9805013927576601,
+   "recon": 0.7546916890080428
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 361.128526645768,
+  "certified": true,
+  "floor": 72.2257053291536,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 142.88083564097275,
+  "alert_recall": {
+   "bruteforce": 0.9838709677419355,
+   "ddos": 0.9228571428571428,
+   "dos": 0.9668367346938775,
+   "malware": 0.9858156028368794,
+   "mitm": 0.9805013927576601,
+   "recon": 0.7546916890080428
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 574.251961897423,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9114285714285715,
+   "dos": 0.9566326530612245,
+   "malware": 1.0,
+   "mitm": 0.9554317548746518,
+   "recon": 0.6916890080428955
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 574.251961897423,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.92,
+   "dos": 0.9693877551020408,
+   "malware": 1.0,
+   "mitm": 0.9637883008356546,
+   "recon": 0.7064343163538874
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 574.251961897423,
+  "certified": false,
+  "floor": 574.251961897423,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 142.88083564097275,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.96,
+   "dos": 0.9872448979591837,
+   "malware": 1.0,
+   "mitm": 0.9944289693593314,
+   "recon": 0.7761394101876675
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 1148.503923794846,
+  "certified": true,
+  "floor": 574.251961897423,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 142.88083564097275,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.94,
+   "dos": 0.9821428571428571,
+   "malware": 1.0,
+   "mitm": 0.9916434540389972,
+   "recon": 0.7640750670241286
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 2871.259809487115,
+  "certified": true,
+  "floor": 574.251961897423,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 1000.9348320116898,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9771428571428571,
+   "dos": 0.9923469387755102,
+   "malware": 1.0,
+   "mitm": 0.9944289693593314,
+   "recon": 0.839142091152815
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 290.9254968981073,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9114285714285715,
+   "dos": 0.9693877551020408,
+   "malware": 1.0,
+   "mitm": 0.9916434540389972,
+   "recon": 0.6997319034852547
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 290.9254968981073,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.92,
+   "dos": 0.9693877551020408,
+   "malware": 1.0,
+   "mitm": 0.9916434540389972,
+   "recon": 0.7091152815013405
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 290.9254968981073,
+  "certified": false,
+  "floor": 290.9254968981073,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 351.40859107138306,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9628571428571429,
+   "dos": 0.9872448979591837,
+   "malware": 1.0,
+   "mitm": 0.9944289693593314,
+   "recon": 0.7774798927613941
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 581.8509937962147,
+  "certified": false,
+  "floor": 290.9254968981073,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 420.9178428815198,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9628571428571429,
+   "dos": 0.9872448979591837,
+   "malware": 1.0,
+   "mitm": 0.9944289693593314,
+   "recon": 0.7801608579088471
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 1454.6274844905365,
+  "certified": true,
+  "floor": 290.9254968981073,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 420.9178428815198,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9628571428571429,
+   "dos": 0.9872448979591837,
+   "malware": 1.0,
+   "mitm": 0.9944289693593314,
+   "recon": 0.7801608579088471
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 68.57142857142857,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.91,
+   "dos": 0.9821428571428571,
+   "malware": 0.9833333333333333,
+   "mitm": 1.0,
+   "recon": 0.812807881773399
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 68.57142857142857,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.93,
+   "dos": 0.9910714285714286,
+   "malware": 0.9833333333333333,
+   "mitm": 1.0,
+   "recon": 0.8177339901477833
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 68.57142857142857,
+  "certified": true,
+  "floor": 68.57142857142857,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.87,
+   "dos": 0.9017857142857143,
+   "malware": 0.9333333333333333,
+   "mitm": 0.9642857142857143,
+   "recon": 0.6995073891625616
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 137.14285714285714,
+  "certified": true,
+  "floor": 68.57142857142857,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.91,
+   "dos": 0.9553571428571429,
+   "malware": 0.9666666666666667,
+   "mitm": 0.9880952380952381,
+   "recon": 0.7783251231527094
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 342.85714285714283,
+  "certified": true,
+  "floor": 68.57142857142857,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 212.3900874511095,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.93,
+   "dos": 0.9910714285714286,
+   "malware": 0.9833333333333333,
+   "mitm": 1.0,
+   "recon": 0.8472906403940886
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 527.0242800677584,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.92,
+   "dos": 1.0,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.7931034482758621
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 527.0242800677584,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.92,
+   "dos": 1.0,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.812807881773399
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 527.0242800677584,
+  "certified": false,
+  "floor": 527.0242800677584,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 143.10380036209585,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.98,
+   "dos": 1.0,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.9064039408866995
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 1054.0485601355167,
+  "certified": true,
+  "floor": 527.0242800677584,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 143.10380036209585,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.94,
+   "dos": 1.0,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.8522167487684729
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 2635.121400338792,
+  "certified": true,
+  "floor": 527.0242800677584,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 931.425580201553,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.99,
+   "dos": 1.0,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.9211822660098522
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 267.2452253628724,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.92,
+   "dos": 1.0,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.7881773399014779
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 267.2452253628724,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 69.50925181013676,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.92,
+   "dos": 1.0,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.812807881773399
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 267.2452253628724,
+  "certified": false,
+  "floor": 267.2452253628724,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 282.12230398236943,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.98,
+   "dos": 1.0,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.8866995073891626
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 534.4904507257448,
+  "certified": true,
+  "floor": 267.2452253628724,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 143.10380036209585,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.94,
+   "dos": 1.0,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.8177339901477833
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 0,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 1336.226126814362,
+  "certified": true,
+  "floor": 267.2452253628724,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7505053353257234,
+  "false_alerts_per_day": 351.40859107138306,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.97,
+   "dos": 1.0,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.8719211822660099
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.987667009249743,
+   "dos": 0.9952746603662138,
+   "malware": 0.9988717562993606,
+   "mitm": 0.9914094813872096,
+   "recon": 0.9184793258867333
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "kind": "edge",
+  "latency_batch_us": 581.9383499998366,
+  "latency_single_ms": 1.504591499979142,
+  "model_bytes": 16356059,
+  "train_s": 26.908586502075195,
+  "n_features": 93
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 83.88349514563107,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.9230769230769231,
+   "ddos": 0.9036544850498339,
+   "dos": 0.9291882556131261,
+   "malware": 0.9375,
+   "mitm": 0.8109756097560976,
+   "recon": 0.8808743169398907
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 83.88349514563107,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.925249169435216,
+   "dos": 0.9637305699481865,
+   "malware": 0.9479166666666666,
+   "mitm": 0.8719512195121951,
+   "recon": 0.9202185792349726
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 83.88349514563107,
+  "certified": true,
+  "floor": 83.88349514563107,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.9230769230769231,
+   "ddos": 0.9036544850498339,
+   "dos": 0.9291882556131261,
+   "malware": 0.9375,
+   "mitm": 0.8109756097560976,
+   "recon": 0.8808743169398907
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 167.76699029126215,
+  "certified": true,
+  "floor": 83.88349514563107,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.9230769230769231,
+   "ddos": 0.9036544850498339,
+   "dos": 0.9291882556131261,
+   "malware": 0.9375,
+   "mitm": 0.8109756097560976,
+   "recon": 0.8808743169398907
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 419.41747572815535,
+  "certified": true,
+  "floor": 83.88349514563107,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9335548172757475,
+   "dos": 0.9654576856649395,
+   "malware": 0.9479166666666666,
+   "mitm": 0.9390243902439024,
+   "recon": 0.9377049180327869
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 792.3873448835686,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 249.71098265895955,
+  "alert_recall": {
+   "bruteforce": 0.9230769230769231,
+   "ddos": 0.9186046511627907,
+   "dos": 0.9343696027633851,
+   "malware": 0.9479166666666666,
+   "mitm": 0.8780487804878049,
+   "recon": 0.8885245901639345
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 792.3873448835686,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 249.71098265895955,
+  "alert_recall": {
+   "bruteforce": 0.9230769230769231,
+   "ddos": 0.9269102990033222,
+   "dos": 0.9378238341968912,
+   "malware": 0.9479166666666666,
+   "mitm": 0.8841463414634146,
+   "recon": 0.898360655737705
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 792.3873448835686,
+  "certified": false,
+  "floor": 792.3873448835686,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 321.6510326173276,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9651162790697675,
+   "dos": 0.9827288428324698,
+   "malware": 0.96875,
+   "mitm": 0.9634146341463414,
+   "recon": 0.9595628415300547
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 1584.7746897671373,
+  "certified": false,
+  "floor": 792.3873448835686,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 393.4118299595203,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9700996677740864,
+   "dos": 0.9827288428324698,
+   "malware": 0.96875,
+   "mitm": 0.9634146341463414,
+   "recon": 0.9628415300546448
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 3961.936724417843,
+  "certified": true,
+  "floor": 792.3873448835686,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 680.455019328291,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9700996677740864,
+   "dos": 0.9827288428324698,
+   "malware": 0.9791666666666666,
+   "mitm": 0.9634146341463414,
+   "recon": 0.9639344262295082
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 371.49797570850205,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.9230769230769231,
+   "ddos": 0.9136212624584718,
+   "dos": 0.9205526770293609,
+   "malware": 0.90625,
+   "mitm": 0.8658536585365854,
+   "recon": 0.8874316939890711
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 371.49797570850205,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.9230769230769231,
+   "ddos": 0.9219269102990033,
+   "dos": 0.9378238341968912,
+   "malware": 0.9166666666666666,
+   "mitm": 0.9329268292682927,
+   "recon": 0.9005464480874317
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 371.49797570850205,
+  "certified": false,
+  "floor": 371.49797570850205,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 83.23699421965318,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9551495016611296,
+   "dos": 0.9827288428324698,
+   "malware": 0.9583333333333334,
+   "mitm": 0.9878048780487805,
+   "recon": 0.9497267759562842
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 742.9959514170041,
+  "certified": false,
+  "floor": 371.49797570850205,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 649.6597768608876,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9601328903654485,
+   "dos": 0.9827288428324698,
+   "malware": 0.9583333333333334,
+   "mitm": 0.9939024390243902,
+   "recon": 0.9562841530054644
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 1857.4898785425103,
+  "certified": true,
+  "floor": 371.49797570850205,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 763.2183239290823,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9601328903654485,
+   "dos": 0.9827288428324698,
+   "malware": 0.9583333333333334,
+   "mitm": 0.9939024390243902,
+   "recon": 0.9573770491803278
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 72.9113924050633,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 68.78980891719745,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.96,
+   "dos": 0.9880239520958084,
+   "malware": 0.95,
+   "mitm": 1.0,
+   "recon": 0.9561752988047809
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 72.9113924050633,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 68.78980891719745,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.96,
+   "dos": 0.9880239520958084,
+   "malware": 0.95,
+   "mitm": 1.0,
+   "recon": 0.9601593625498008
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 72.9113924050633,
+  "certified": true,
+  "floor": 72.9113924050633,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9085714285714286,
+   "dos": 0.9580838323353293,
+   "malware": 0.95,
+   "mitm": 0.8666666666666667,
+   "recon": 0.852589641434263
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 145.8227848101266,
+  "certified": true,
+  "floor": 72.9113924050633,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 68.78980891719745,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9257142857142857,
+   "dos": 0.9700598802395209,
+   "malware": 0.95,
+   "mitm": 0.9333333333333333,
+   "recon": 0.8844621513944223
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 364.55696202531647,
+  "certified": true,
+  "floor": 72.9113924050633,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 137.5796178343949,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9371428571428572,
+   "dos": 0.9760479041916168,
+   "malware": 0.95,
+   "mitm": 1.0,
+   "recon": 0.9083665338645418
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 589.3619424054207,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 249.71098265895955,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.96,
+   "dos": 0.9820359281437125,
+   "malware": 0.95,
+   "mitm": 0.9777777777777777,
+   "recon": 0.9402390438247012
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 589.3619424054207,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 249.71098265895955,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9657142857142857,
+   "dos": 0.9820359281437125,
+   "malware": 0.95,
+   "mitm": 1.0,
+   "recon": 0.9442231075697212
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 589.3619424054207,
+  "certified": false,
+  "floor": 589.3619424054207,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 462.2016388767177,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9771428571428571,
+   "dos": 1.0,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.9800796812749004
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 1178.7238848108414,
+  "certified": true,
+  "floor": 589.3619424054207,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 530.9914477939151,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9657142857142857,
+   "dos": 0.9880239520958084,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.9601593625498008
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 2946.809712027103,
+  "certified": true,
+  "floor": 589.3619424054207,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 897.7199397328509,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9714285714285714,
+   "dos": 1.0,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.9721115537848606
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 207.504835589942,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9485714285714286,
+   "dos": 0.9820359281437125,
+   "malware": 0.95,
+   "mitm": 1.0,
+   "recon": 0.9482071713147411
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 207.504835589942,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9485714285714286,
+   "dos": 0.9820359281437125,
+   "malware": 0.95,
+   "mitm": 1.0,
+   "recon": 0.9482071713147411
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 207.504835589942,
+  "certified": false,
+  "floor": 207.504835589942,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 68.78980891719745,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9714285714285714,
+   "dos": 0.9880239520958084,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.9641434262948207
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 415.009671179884,
+  "certified": false,
+  "floor": 207.504835589942,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 571.2604886741668,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9714285714285714,
+   "dos": 0.9880239520958084,
+   "malware": 1.0,
+   "mitm": 1.0,
+   "recon": 0.9641434262948207
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 1,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 1037.52417794971,
+  "certified": true,
+  "floor": 207.504835589942,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.675362815061868,
+  "false_alerts_per_day": 137.5796178343949,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9542857142857143,
+   "dos": 0.9880239520958084,
+   "malware": 0.95,
+   "mitm": 1.0,
+   "recon": 0.952191235059761
+  },
+  "record_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9890916303054343,
+   "dos": 0.9949186991869918,
+   "malware": 0.9782870928829915,
+   "mitm": 0.9696,
+   "recon": 0.9825213322323149
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 71.40495867768595,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 300.0,
+  "alert_recall": {
+   "ddos": 0.835820895522388,
+   "dos": 0.8746803069053708,
+   "mitm": 0.85,
+   "recon": 0.7718204488778054
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 5.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 71.40495867768595,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 449.99999999999994,
+  "alert_recall": {
+   "ddos": 0.8383084577114428,
+   "dos": 0.8746803069053708,
+   "mitm": 0.85,
+   "recon": 0.7743142144638404
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 5.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 71.40495867768595,
+  "certified": true,
+  "floor": 71.40495867768595,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.7213930348258707,
+   "dos": 0.7570332480818415,
+   "mitm": 0.725,
+   "recon": 0.6496259351620948
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 142.8099173553719,
+  "certified": true,
+  "floor": 71.40495867768595,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.7213930348258707,
+   "dos": 0.7570332480818415,
+   "mitm": 0.725,
+   "recon": 0.6496259351620948
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 357.02479338842977,
+  "certified": true,
+  "floor": 71.40495867768595,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.7412935323383084,
+   "dos": 0.782608695652174,
+   "mitm": 0.75,
+   "recon": 0.685785536159601
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 567.1714520803249,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.845771144278607,
+   "dos": 0.9002557544757033,
+   "mitm": 0.8583333333333333,
+   "recon": 0.7830423940149626
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 567.1714520803249,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 75.0,
+  "alert_recall": {
+   "ddos": 0.8582089552238806,
+   "dos": 0.9002557544757033,
+   "mitm": 0.8666666666666667,
+   "recon": 0.8029925187032418
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 567.1714520803249,
+  "certified": false,
+  "floor": 567.1714520803249,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 375.06516072980014,
+  "alert_recall": {
+   "ddos": 0.8855721393034826,
+   "dos": 0.9181585677749361,
+   "mitm": 0.9416666666666667,
+   "recon": 0.8665835411471322
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 1134.3429041606498,
+  "certified": true,
+  "floor": 567.1714520803249,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 582.3830918987925,
+  "alert_recall": {
+   "ddos": 0.8482587064676617,
+   "dos": 0.9028132992327366,
+   "mitm": 0.875,
+   "recon": 0.8366583541147132
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 2835.8572604016244,
+  "certified": true,
+  "floor": 567.1714520803249,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 1086.085536715404,
+  "alert_recall": {
+   "ddos": 0.8805970149253731,
+   "dos": 0.9130434782608695,
+   "mitm": 0.975,
+   "recon": 0.9164588528678305
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 213.3861657923404,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.8557213930348259,
+   "dos": 0.8951406649616368,
+   "mitm": 0.9166666666666666,
+   "recon": 0.7992518703241895
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 213.3861657923404,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 75.0,
+  "alert_recall": {
+   "ddos": 0.8656716417910447,
+   "dos": 0.8951406649616368,
+   "mitm": 0.925,
+   "recon": 0.8154613466334164
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 213.3861657923404,
+  "certified": false,
+  "floor": 213.3861657923404,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 300.0,
+  "alert_recall": {
+   "ddos": 0.8855721393034826,
+   "dos": 0.9130434782608695,
+   "mitm": 0.9583333333333334,
+   "recon": 0.8503740648379052
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 426.7723315846808,
+  "certified": false,
+  "floor": 213.3861657923404,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 371.701244813278,
+  "alert_recall": {
+   "ddos": 0.8980099502487562,
+   "dos": 0.9181585677749361,
+   "mitm": 0.975,
+   "recon": 0.8678304239401496
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 1066.930828961702,
+  "certified": true,
+  "floor": 213.3861657923404,
+  "n_day": 69120.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 1086.085536715404,
+  "alert_recall": {
+   "ddos": 0.8781094527363185,
+   "dos": 0.907928388746803,
+   "mitm": 0.975,
+   "recon": 0.9077306733167082
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 68.16568047337279,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 449.99999999999994,
+  "alert_recall": {
+   "ddos": 0.864406779661017,
+   "dos": 0.9385964912280702,
+   "mitm": 0.9375,
+   "recon": 0.8584474885844748
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 68.16568047337279,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 449.99999999999994,
+  "alert_recall": {
+   "ddos": 0.8813559322033898,
+   "dos": 0.9473684210526315,
+   "mitm": 0.96875,
+   "recon": 0.9041095890410958
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 68.16568047337279,
+  "certified": true,
+  "floor": 68.16568047337279,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.7796610169491526,
+   "dos": 0.8859649122807017,
+   "mitm": 0.875,
+   "recon": 0.7534246575342466
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 136.33136094674558,
+  "certified": true,
+  "floor": 68.16568047337279,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.7796610169491526,
+   "dos": 0.8859649122807017,
+   "mitm": 0.875,
+   "recon": 0.7534246575342466
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 340.82840236686394,
+  "certified": true,
+  "floor": 68.16568047337279,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.8050847457627118,
+   "dos": 0.8947368421052632,
+   "mitm": 0.9375,
+   "recon": 0.7808219178082192
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 523.6363636363636,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.8728813559322034,
+   "dos": 0.9385964912280702,
+   "mitm": 0.9375,
+   "recon": 0.8949771689497716
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 523.6363636363636,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.8813559322033898,
+   "dos": 0.9473684210526315,
+   "mitm": 0.96875,
+   "recon": 0.9041095890410958
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 523.6363636363636,
+  "certified": true,
+  "floor": 523.6363636363636,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.864406779661017,
+   "dos": 0.9385964912280702,
+   "mitm": 0.9375,
+   "recon": 0.8995433789954338
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 1047.2727272727273,
+  "certified": true,
+  "floor": 523.6363636363636,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 582.3830918987925,
+  "alert_recall": {
+   "ddos": 0.8813559322033898,
+   "dos": 0.9473684210526315,
+   "mitm": 1.0,
+   "recon": 0.91324200913242
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 2618.181818181818,
+  "certified": true,
+  "floor": 523.6363636363636,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 1086.085536715404,
+  "alert_recall": {
+   "ddos": 0.8983050847457628,
+   "dos": 0.9473684210526315,
+   "mitm": 1.0,
+   "recon": 0.9452054794520548
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 200.71925133689837,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.8813559322033898,
+   "dos": 0.9473684210526315,
+   "mitm": 0.96875,
+   "recon": 0.8995433789954338
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 200.71925133689837,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.8898305084745762,
+   "dos": 0.9473684210526315,
+   "mitm": 0.96875,
+   "recon": 0.9041095890410958
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 200.71925133689837,
+  "certified": false,
+  "floor": 200.71925133689837,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.9152542372881356,
+   "dos": 0.9473684210526315,
+   "mitm": 1.0,
+   "recon": 0.9497716894977168
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 401.43850267379673,
+  "certified": false,
+  "floor": 200.71925133689837,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 71.70124481327801,
+  "alert_recall": {
+   "ddos": 0.9152542372881356,
+   "dos": 0.9473684210526315,
+   "mitm": 1.0,
+   "recon": 0.954337899543379
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 2,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 1003.5962566844919,
+  "certified": true,
+  "floor": 200.71925133689837,
+  "n_day": 11520.0,
+  "entities": 8,
+  "q": 0.7704630626029443,
+  "false_alerts_per_day": 1086.085536715404,
+  "alert_recall": {
+   "ddos": 0.8983050847457628,
+   "dos": 0.9473684210526315,
+   "mitm": 1.0,
+   "recon": 0.9360730593607306
+  },
+  "record_recall": {
+   "ddos": 0.9688385269121813,
+   "dos": 0.9765111180707798,
+   "mitm": 0.9832635983263598,
+   "recon": 0.9424543946932007
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 73.57664233576644,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 143.40248962655602,
+  "alert_recall": {
+   "bruteforce": 0.7758620689655172,
+   "ddos": 0.8776119402985074,
+   "dos": 0.9191919191919192,
+   "malware": 0.94,
+   "mitm": 0.898876404494382,
+   "recon": 0.7072463768115942,
+   "web": 0.17753623188405798
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 73.57664233576644,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 143.40248962655602,
+  "alert_recall": {
+   "bruteforce": 0.7758620689655172,
+   "ddos": 0.8776119402985074,
+   "dos": 0.9191919191919192,
+   "malware": 0.94,
+   "mitm": 0.898876404494382,
+   "recon": 0.7072463768115942,
+   "web": 0.17753623188405798
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 73.57664233576644,
+  "certified": true,
+  "floor": 73.57664233576644,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.5344827586206896,
+   "ddos": 0.7940298507462686,
+   "dos": 0.8055555555555556,
+   "malware": 0.8685714285714285,
+   "mitm": 0.8314606741573034,
+   "recon": 0.618840579710145,
+   "web": 0.06159420289855073
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 147.15328467153287,
+  "certified": true,
+  "floor": 73.57664233576644,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.5775862068965517,
+   "ddos": 0.8328358208955224,
+   "dos": 0.8434343434343434,
+   "malware": 0.8914285714285715,
+   "mitm": 0.8595505617977528,
+   "recon": 0.6405797101449275,
+   "web": 0.08333333333333333
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 367.8832116788322,
+  "certified": true,
+  "floor": 73.57664233576644,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 359.22383452323686,
+  "alert_recall": {
+   "bruteforce": 0.8620689655172413,
+   "ddos": 0.9253731343283582,
+   "dos": 0.946969696969697,
+   "malware": 0.9685714285714285,
+   "mitm": 0.9382022471910112,
+   "recon": 0.7666666666666667,
+   "web": 0.3007246376811594
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 512.5603569032388,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 70.1868399675061,
+  "alert_recall": {
+   "bruteforce": 0.75,
+   "ddos": 0.8985074626865671,
+   "dos": 0.9267676767676768,
+   "malware": 0.9285714285714286,
+   "mitm": 0.9044943820224719,
+   "recon": 0.7739130434782608,
+   "web": 0.036231884057971016
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 512.5603569032388,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 70.1868399675061,
+  "alert_recall": {
+   "bruteforce": 0.7586206896551724,
+   "ddos": 0.9014925373134328,
+   "dos": 0.9368686868686869,
+   "malware": 0.9314285714285714,
+   "mitm": 0.9044943820224719,
+   "recon": 0.7797101449275362,
+   "web": 0.06159420289855073
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 512.5603569032388,
+  "certified": false,
+  "floor": 512.5603569032388,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 213.58932959406212,
+  "alert_recall": {
+   "bruteforce": 0.8706896551724138,
+   "ddos": 0.9373134328358209,
+   "dos": 0.9621212121212122,
+   "malware": 0.9628571428571429,
+   "mitm": 0.949438202247191,
+   "recon": 0.8202898550724638,
+   "web": 0.17753623188405798
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 1025.1207138064776,
+  "certified": true,
+  "floor": 512.5603569032388,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 214.30694005090893,
+  "alert_recall": {
+   "bruteforce": 0.7413793103448276,
+   "ddos": 0.9014925373134328,
+   "dos": 0.9242424242424242,
+   "malware": 0.9257142857142857,
+   "mitm": 0.9438202247191011,
+   "recon": 0.8043478260869565,
+   "web": 0.06159420289855073
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 2562.801784516194,
+  "certified": true,
+  "floor": 512.5603569032388,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 429.41067449074296,
+  "alert_recall": {
+   "bruteforce": 0.8793103448275862,
+   "ddos": 0.9402985074626866,
+   "dos": 0.9646464646464646,
+   "malware": 0.9685714285714285,
+   "mitm": 0.949438202247191,
+   "recon": 0.8376811594202899,
+   "web": 0.3007246376811594
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 218.54195569288035,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.6810344827586207,
+   "ddos": 0.9044776119402985,
+   "dos": 0.9292929292929293,
+   "malware": 0.9228571428571428,
+   "mitm": 0.898876404494382,
+   "recon": 0.736231884057971,
+   "web": 0.08333333333333333
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 5.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 218.54195569288035,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.7586206896551724,
+   "ddos": 0.9044776119402985,
+   "dos": 0.9343434343434344,
+   "malware": 0.9342857142857143,
+   "mitm": 0.898876404494382,
+   "recon": 0.7405797101449275,
+   "web": 0.17753623188405798
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 5.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 218.54195569288035,
+  "certified": false,
+  "floor": 218.54195569288035,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 215.10373443983403,
+  "alert_recall": {
+   "bruteforce": 0.853448275862069,
+   "ddos": 0.9402985074626866,
+   "dos": 0.9595959595959596,
+   "malware": 0.9657142857142857,
+   "mitm": 0.9438202247191011,
+   "recon": 0.8217391304347826,
+   "web": 0.2318840579710145
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 437.0839113857607,
+  "certified": false,
+  "floor": 218.54195569288035,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 285.29057440734016,
+  "alert_recall": {
+   "bruteforce": 0.8620689655172413,
+   "ddos": 0.9402985074626866,
+   "dos": 0.9595959595959596,
+   "malware": 0.9685714285714285,
+   "mitm": 0.9438202247191011,
+   "recon": 0.8347826086956521,
+   "web": 0.2318840579710145
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 1092.7097784644018,
+  "certified": true,
+  "floor": 218.54195569288035,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 429.41067449074296,
+  "alert_recall": {
+   "bruteforce": 0.8620689655172413,
+   "ddos": 0.9402985074626866,
+   "dos": 0.9595959595959596,
+   "malware": 0.9685714285714285,
+   "mitm": 0.9438202247191011,
+   "recon": 0.8347826086956521,
+   "web": 0.3007246376811594
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 68.57142857142857,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 71.70124481327801,
+  "alert_recall": {
+   "bruteforce": 0.9583333333333334,
+   "ddos": 0.9489795918367347,
+   "dos": 0.991304347826087,
+   "malware": 0.9864864864864865,
+   "mitm": 0.96,
+   "recon": 0.8263157894736842,
+   "web": 0.34
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 68.57142857142857,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 143.40248962655602,
+  "alert_recall": {
+   "bruteforce": 0.9583333333333334,
+   "ddos": 0.9693877551020408,
+   "dos": 0.991304347826087,
+   "malware": 0.9864864864864865,
+   "mitm": 0.96,
+   "recon": 0.8368421052631579,
+   "web": 0.34
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 68.57142857142857,
+  "certified": true,
+  "floor": 68.57142857142857,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.875,
+   "ddos": 0.8775510204081632,
+   "dos": 0.9304347826086956,
+   "malware": 0.9459459459459459,
+   "mitm": 0.88,
+   "recon": 0.7368421052631579,
+   "web": 0.32
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 137.14285714285714,
+  "certified": true,
+  "floor": 68.57142857142857,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.9166666666666666,
+   "ddos": 0.9081632653061225,
+   "dos": 0.9652173913043478,
+   "malware": 0.9594594594594594,
+   "mitm": 0.88,
+   "recon": 0.7473684210526316,
+   "web": 0.32
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 342.85714285714283,
+  "certified": true,
+  "floor": 68.57142857142857,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 71.70124481327801,
+  "alert_recall": {
+   "bruteforce": 0.9166666666666666,
+   "ddos": 0.9387755102040817,
+   "dos": 0.9739130434782609,
+   "malware": 0.9594594594594594,
+   "mitm": 0.88,
+   "recon": 0.7736842105263158,
+   "web": 0.34
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 461.2987012987013,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 70.1868399675061,
+  "alert_recall": {
+   "bruteforce": 0.9583333333333334,
+   "ddos": 0.9591836734693877,
+   "dos": 0.991304347826087,
+   "malware": 0.9594594594594594,
+   "mitm": 0.92,
+   "recon": 0.8789473684210526,
+   "web": 0.3
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 461.2987012987013,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 70.1868399675061,
+  "alert_recall": {
+   "bruteforce": 0.9583333333333334,
+   "ddos": 0.9591836734693877,
+   "dos": 0.991304347826087,
+   "malware": 0.972972972972973,
+   "mitm": 0.96,
+   "recon": 0.8894736842105263,
+   "web": 0.3
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 461.2987012987013,
+  "certified": false,
+  "floor": 461.2987012987013,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 141.8880847807841,
+  "alert_recall": {
+   "bruteforce": 0.9583333333333334,
+   "ddos": 0.9897959183673469,
+   "dos": 0.991304347826087,
+   "malware": 0.9864864864864865,
+   "mitm": 1.0,
+   "recon": 0.9105263157894737,
+   "web": 0.32
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 922.5974025974026,
+  "certified": true,
+  "floor": 461.2987012987013,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 141.8880847807841,
+  "alert_recall": {
+   "bruteforce": 0.9583333333333334,
+   "ddos": 0.9591836734693877,
+   "dos": 0.991304347826087,
+   "malware": 0.972972972972973,
+   "mitm": 0.9,
+   "recon": 0.8894736842105263,
+   "web": 0.34
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 2306.4935064935066,
+  "certified": true,
+  "floor": 461.2987012987013,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 356.99181922061814,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 1.0,
+   "dos": 1.0,
+   "malware": 0.9864864864864865,
+   "mitm": 0.96,
+   "recon": 0.9105263157894737,
+   "web": 0.66
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 201.52597402597402,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "bruteforce": 0.9166666666666666,
+   "ddos": 0.9489795918367347,
+   "dos": 0.991304347826087,
+   "malware": 0.972972972972973,
+   "mitm": 0.92,
+   "recon": 0.8631578947368421,
+   "web": 0.32
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 201.52597402597402,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 71.70124481327801,
+  "alert_recall": {
+   "bruteforce": 0.9583333333333334,
+   "ddos": 0.9489795918367347,
+   "dos": 0.991304347826087,
+   "malware": 0.9864864864864865,
+   "mitm": 0.92,
+   "recon": 0.868421052631579,
+   "web": 0.32
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 201.52597402597402,
+  "certified": false,
+  "floor": 201.52597402597402,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 285.29057440734016,
+  "alert_recall": {
+   "bruteforce": 0.9583333333333334,
+   "ddos": 0.9897959183673469,
+   "dos": 0.991304347826087,
+   "malware": 0.9864864864864865,
+   "mitm": 0.98,
+   "recon": 0.9105263157894737,
+   "web": 0.34
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 403.05194805194805,
+  "certified": false,
+  "floor": 201.52597402597402,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 356.99181922061814,
+  "alert_recall": {
+   "bruteforce": 1.0,
+   "ddos": 0.9897959183673469,
+   "dos": 0.991304347826087,
+   "malware": 0.9864864864864865,
+   "mitm": 1.0,
+   "recon": 0.9157894736842105,
+   "web": 0.34
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 3,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 1007.6298701298701,
+  "certified": true,
+  "floor": 201.52597402597402,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.9661972612723263,
+  "false_alerts_per_day": 213.58932959406212,
+  "alert_recall": {
+   "bruteforce": 0.9583333333333334,
+   "ddos": 0.9591836734693877,
+   "dos": 0.991304347826087,
+   "malware": 0.9864864864864865,
+   "mitm": 0.94,
+   "recon": 0.8894736842105263,
+   "web": 0.38
+  },
+  "record_recall": {
+   "bruteforce": 0.8848238482384824,
+   "ddos": 0.9874145990650846,
+   "dos": 0.9921378893256728,
+   "malware": 0.9711294416243654,
+   "mitm": 0.9784172661870504,
+   "recon": 0.9185323383084577,
+   "web": 0.1488120050020842
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 71.8289786223278,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.8714733542319749,
+   "dos": 0.8802395209580839,
+   "malware": 0.75,
+   "mitm": 0.6805555555555556,
+   "recon": 0.6385185185185185
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 71.8289786223278,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.8714733542319749,
+   "dos": 0.8802395209580839,
+   "malware": 0.765625,
+   "mitm": 0.6944444444444444,
+   "recon": 0.6385185185185185
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 71.8289786223278,
+  "certified": true,
+  "floor": 71.8289786223278,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.8746081504702194,
+   "dos": 0.8832335329341318,
+   "malware": 0.78125,
+   "mitm": 0.6944444444444444,
+   "recon": 0.6385185185185185
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 143.6579572446556,
+  "certified": true,
+  "floor": 71.8289786223278,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.8746081504702194,
+   "dos": 0.8832335329341318,
+   "malware": 0.78125,
+   "mitm": 0.6944444444444444,
+   "recon": 0.6385185185185185
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "pooled",
+  "budget": 359.14489311163896,
+  "certified": true,
+  "floor": 71.8289786223278,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 143.58184100314415,
+  "alert_recall": {
+   "ddos": 0.896551724137931,
+   "dos": 0.9251497005988024,
+   "malware": 0.84375,
+   "mitm": 0.875,
+   "recon": 0.7244444444444444
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 499.73366158418327,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.8746081504702194,
+   "dos": 0.8832335329341318,
+   "malware": 0.71875,
+   "mitm": 0.7222222222222222,
+   "recon": 0.6385185185185185
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 499.73366158418327,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 71.64179104477613,
+  "alert_recall": {
+   "ddos": 0.8840125391849529,
+   "dos": 0.8922155688622755,
+   "malware": 0.765625,
+   "mitm": 0.7222222222222222,
+   "recon": 0.6622222222222223
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 499.73366158418327,
+  "certified": false,
+  "floor": 499.73366158418327,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 143.58184100314415,
+  "alert_recall": {
+   "ddos": 0.896551724137931,
+   "dos": 0.9311377245508982,
+   "malware": 0.828125,
+   "mitm": 0.9027777777777778,
+   "recon": 0.7451851851851852
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 999.4673231683665,
+  "certified": true,
+  "floor": 499.73366158418327,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 143.58184100314415,
+  "alert_recall": {
+   "ddos": 0.890282131661442,
+   "dos": 0.9041916167664671,
+   "malware": 0.828125,
+   "mitm": 0.8888888888888888,
+   "recon": 0.7066666666666667
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "per_entity",
+  "budget": 2498.6683079209165,
+  "certified": true,
+  "floor": 499.73366158418327,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 940.2336954690808,
+  "alert_recall": {
+   "ddos": 0.9373040752351097,
+   "dos": 0.9401197604790419,
+   "malware": 0.875,
+   "mitm": 0.9861111111111112,
+   "recon": 0.8148148148148148
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 214.6700025138018,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.8714733542319749,
+   "dos": 0.8862275449101796,
+   "malware": 0.765625,
+   "mitm": 0.7916666666666666,
+   "recon": 0.6474074074074074
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 214.6700025138018,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 71.94004995836802,
+  "alert_recall": {
+   "ddos": 0.877742946708464,
+   "dos": 0.8952095808383234,
+   "malware": 0.8125,
+   "mitm": 0.8472222222222222,
+   "recon": 0.6651851851851852
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 214.6700025138018,
+  "certified": false,
+  "floor": 214.6700025138018,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 143.58184100314415,
+  "alert_recall": {
+   "ddos": 0.9216300940438872,
+   "dos": 0.9251497005988024,
+   "malware": 0.828125,
+   "mitm": 0.9166666666666666,
+   "recon": 0.7214814814814815
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 429.3400050276036,
+  "certified": true,
+  "floor": 214.6700025138018,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 71.94004995836802,
+  "alert_recall": {
+   "ddos": 0.8808777429467085,
+   "dos": 0.8982035928143712,
+   "malware": 0.828125,
+   "mitm": 0.8611111111111112,
+   "recon": 0.6933333333333334
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 10.0
+ },
+ {
+  "fold": 4,
+  "win_s": 10.0,
+  "mode": "grouped",
+  "budget": 1073.3500125690089,
+  "certified": true,
+  "floor": 214.6700025138018,
+  "n_day": 60480.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 215.52189096151216,
+  "alert_recall": {
+   "ddos": 0.9310344827586207,
+   "dos": 0.9311377245508982,
+   "malware": 0.875,
+   "mitm": 0.9583333333333334,
+   "recon": 0.7377777777777778
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 67.65100671140941,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.9222222222222223,
+   "dos": 0.9789473684210527,
+   "malware": 0.9230769230769231,
+   "mitm": 0.95,
+   "recon": 0.8076923076923077
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 67.65100671140941,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.9333333333333333,
+   "dos": 0.9789473684210527,
+   "malware": 0.9230769230769231,
+   "mitm": 0.95,
+   "recon": 0.8241758241758241
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 67.65100671140941,
+  "certified": true,
+  "floor": 67.65100671140941,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 71.16968698517297,
+  "alert_recall": {
+   "ddos": 0.9,
+   "dos": 0.9263157894736842,
+   "malware": 0.9230769230769231,
+   "mitm": 0.95,
+   "recon": 0.7362637362637363
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 135.30201342281882,
+  "certified": true,
+  "floor": 67.65100671140941,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 71.16968698517297,
+  "alert_recall": {
+   "ddos": 0.9,
+   "dos": 0.9263157894736842,
+   "malware": 0.9230769230769231,
+   "mitm": 0.95,
+   "recon": 0.7362637362637363
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "pooled",
+  "budget": 338.25503355704706,
+  "certified": true,
+  "floor": 67.65100671140941,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 142.33937397034595,
+  "alert_recall": {
+   "ddos": 0.9222222222222223,
+   "dos": 0.968421052631579,
+   "malware": 0.9230769230769231,
+   "mitm": 0.95,
+   "recon": 0.7967032967032966
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 455.60700169395824,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.9222222222222223,
+   "dos": 0.9789473684210527,
+   "malware": 0.9230769230769231,
+   "mitm": 0.95,
+   "recon": 0.8021978021978022
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 455.60700169395824,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.9333333333333333,
+   "dos": 0.9789473684210527,
+   "malware": 0.9230769230769231,
+   "mitm": 0.95,
+   "recon": 0.8351648351648352
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 455.60700169395824,
+  "certified": false,
+  "floor": 455.60700169395824,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 360.30264324181866,
+  "alert_recall": {
+   "ddos": 0.9666666666666667,
+   "dos": 0.9894736842105263,
+   "malware": 0.9230769230769231,
+   "mitm": 1.0,
+   "recon": 0.9010989010989011
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 911.2140033879165,
+  "certified": true,
+  "floor": 455.60700169395824,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 358.0351100778694,
+  "alert_recall": {
+   "ddos": 0.9444444444444444,
+   "dos": 0.968421052631579,
+   "malware": 0.9230769230769231,
+   "mitm": 0.95,
+   "recon": 0.8681318681318682
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "per_entity",
+  "budget": 2278.035008469791,
+  "certified": true,
+  "floor": 455.60700169395824,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 1082.5730694394267,
+  "alert_recall": {
+   "ddos": 0.9666666666666667,
+   "dos": 0.9789473684210527,
+   "malware": 0.9230769230769231,
+   "mitm": 1.0,
+   "recon": 0.9010989010989011
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 1.0,
+  "certified": false,
+  "floor": 199.48051948051946,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 0.0,
+  "alert_recall": {
+   "ddos": 0.9333333333333333,
+   "dos": 0.9789473684210527,
+   "malware": 0.9230769230769231,
+   "mitm": 0.95,
+   "recon": 0.7967032967032966
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 5.0,
+  "certified": false,
+  "floor": 199.48051948051946,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 71.94004995836802,
+  "alert_recall": {
+   "ddos": 0.9333333333333333,
+   "dos": 0.9789473684210527,
+   "malware": 0.9230769230769231,
+   "mitm": 0.95,
+   "recon": 0.8241758241758241
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 199.48051948051946,
+  "certified": false,
+  "floor": 199.48051948051946,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 143.58184100314415,
+  "alert_recall": {
+   "ddos": 0.9555555555555556,
+   "dos": 0.9894736842105263,
+   "malware": 0.9230769230769231,
+   "mitm": 1.0,
+   "recon": 0.8956043956043956
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 398.9610389610389,
+  "certified": true,
+  "floor": 199.48051948051946,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 143.109736943541,
+  "alert_recall": {
+   "ddos": 0.9333333333333333,
+   "dos": 0.9578947368421052,
+   "malware": 0.9230769230769231,
+   "mitm": 0.95,
+   "recon": 0.8571428571428571
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ },
+ {
+  "fold": 4,
+  "win_s": 60.0,
+  "mode": "grouped",
+  "budget": 997.4025974025973,
+  "certified": true,
+  "floor": 199.48051948051946,
+  "n_day": 10080.0,
+  "entities": 7,
+  "q": 0.838578666292954,
+  "false_alerts_per_day": 286.219473887082,
+  "alert_recall": {
+   "ddos": 0.9555555555555556,
+   "dos": 0.9789473684210527,
+   "malware": 0.9230769230769231,
+   "mitm": 1.0,
+   "recon": 0.8736263736263736
+  },
+  "record_recall": {
+   "ddos": 0.9567506581421588,
+   "dos": 0.9530812324929971,
+   "malware": 0.7264325323475046,
+   "mitm": 0.9445544554455445,
+   "recon": 0.8746690203000883
+  },
+  "ttfa_median_s": 0.0
+ }
+]
